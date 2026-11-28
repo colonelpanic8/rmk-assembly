@@ -1,7 +1,7 @@
 {
   "version": 1,
   "pins": {
-    "base": "c7ee52a39bf9be826d0263667b69c0b094a425b5",
+    "base": "faf25c5035e6bdb1619a0fde3001b3243ce9a495",
     "entries": {
       "feat/auto-switch-transport": "9a86ff854b8f3cdae8ef4d0a5b88d3a139e48b1a",
       "feat/ble-advertising-backoff": "4e5758b362d9c479d69f506cb92cffa4ee4cd79d",
@@ -62,13 +62,13 @@
   },
   "build": {
     "protocol": 1,
-    "generated": "2026-11-27T21:49:19.245648870+00:00",
-    "base": "c7ee52a39bf9be826d0263667b69c0b094a425b5",
-    "commit": "3c75eaf7dc1d78215f53f61e05f97b2d59294274",
-    "pre_provenance_commit": "3c75eaf7dc1d78215f53f61e05f97b2d59294274",
-    "tree": "b9377fd0a73b84b764f8c65c1d6f11f71ff08b10",
-    "built_tree": "b9377fd0a73b84b764f8c65c1d6f11f71ff08b10",
-    "previous_tree": "9509e3b13999b15d018a21c5d68991e92b502a29",
+    "generated": "2026-11-28T21:41:03.344768260+00:00",
+    "base": "faf25c5035e6bdb1619a0fde3001b3243ce9a495",
+    "commit": "1ef65edfddfb0a91b41d819fe7e47666ea975106",
+    "pre_provenance_commit": "1ef65edfddfb0a91b41d819fe7e47666ea975106",
+    "tree": "e1f041cea74f16e39874fb100cc432080cd38df3",
+    "built_tree": "e1f041cea74f16e39874fb100cc432080cd38df3",
+    "previous_tree": "b9377fd0a73b84b764f8c65c1d6f11f71ff08b10",
     "tree_changed": true,
     "conflicts": 29,
     "manifest_entries": [
