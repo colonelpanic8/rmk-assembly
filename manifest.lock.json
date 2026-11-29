@@ -56,21 +56,35 @@
       "pr-1031": "9892ab0c629bdb5bf6bfa17f98f844d8b01533b8",
       "pr-1487": "f69aa2b928ed31b838f76fff405cd80f7ff58aa5",
       "pr-1488": "23e3e32e7ce0914d5475954cc56f730946419b96",
+      "pr-1513": "df5cc91a60436ff7a00218849243172435020706",
+      "pr-1514": "fc8a18496cdad53c26a3c768975f91efd240a9e4",
       "pr-984": "19000cd6d59a8a60d80058dd9d853c091d682c3f",
+      "refactor/ascii-key-table": "ee766d1869860a7c318c5fb781b8f77a1215a69b",
+      "refactor/bitfield-ops": "d5cd4c4426292a3ed296ba0d2c72fa69df311a78",
+      "refactor/config-event-names": "83dd19bd26150fe03cb3a7e7a82bbf0137d436d9",
+      "refactor/config-single-defaults": "8593ec738386221b17405bb4337f19574027ac22",
+      "refactor/config-u8-bounded": "6795bef98f80db8be7c3717f4530a6a941185abc",
+      "refactor/consumer-hid-aliases": "c596998c896dbc7b6731be5f416bc623063761d0",
+      "refactor/keyboard-dead-state": "ecad011ae2351bc44cbf99c1e39c1c0180827275",
+      "refactor/keymap-layer-helpers": "9ec845793f37f28541b5959b361ee5dd6ccc82fc",
+      "refactor/split-gatt-uuids": "cc5f225547d1e66f3025de677d345263a55fcaf6",
+      "refactor/split-serial-manager": "73a496591e02630348af0c3612acfe37148aa44f",
+      "refactor/usb-dfu-alts": "3509cc1a27882f5dff8ba0701ee7080cc4501cf7",
+      "refactor/usb-write-composite": "22c8d55073a1d147355a44354ed63b67acb63b21",
       "runtime-lighting-wake-layers": "7b868058a0f6b91a45e44d5f7420930bd64ff80e"
     }
   },
   "build": {
     "protocol": 1,
-    "generated": "2026-11-28T21:41:03.344768260+00:00",
+    "generated": "2026-11-29T02:10:53.077245853+00:00",
     "base": "faf25c5035e6bdb1619a0fde3001b3243ce9a495",
-    "commit": "1ef65edfddfb0a91b41d819fe7e47666ea975106",
-    "pre_provenance_commit": "1ef65edfddfb0a91b41d819fe7e47666ea975106",
-    "tree": "e1f041cea74f16e39874fb100cc432080cd38df3",
-    "built_tree": "e1f041cea74f16e39874fb100cc432080cd38df3",
-    "previous_tree": "b9377fd0a73b84b764f8c65c1d6f11f71ff08b10",
+    "commit": "1259ce39f7949d2858631577b46a5dc4f79b9c53",
+    "pre_provenance_commit": "1259ce39f7949d2858631577b46a5dc4f79b9c53",
+    "tree": "9f0a04cdef9326d7622210854b8e2261a73ab2ce",
+    "built_tree": "9f0a04cdef9326d7622210854b8e2261a73ab2ce",
+    "previous_tree": "e1f041cea74f16e39874fb100cc432080cd38df3",
     "tree_changed": true,
-    "conflicts": 29,
+    "conflicts": 38,
     "manifest_entries": [
       {
         "name": "fold/macro-hooks",
@@ -419,6 +433,94 @@
         "kind": "branch",
         "source": "fork:fix/rynk-driver-partial-frame",
         "pin": "31ec6fb7d86fd5eef938e529f66da70a1447f0a7"
+      },
+      {
+        "name": "pr-1513",
+        "kind": "pr",
+        "source": "upstream#1513",
+        "pin": "df5cc91a60436ff7a00218849243172435020706",
+        "fixup": "8b27012e7d31edfec9f78b9139ff9fec101b05bb"
+      },
+      {
+        "name": "pr-1514",
+        "kind": "pr",
+        "source": "upstream#1514",
+        "pin": "fc8a18496cdad53c26a3c768975f91efd240a9e4"
+      },
+      {
+        "name": "refactor/bitfield-ops",
+        "kind": "branch",
+        "source": "fork:refactor/bitfield-ops",
+        "pin": "d5cd4c4426292a3ed296ba0d2c72fa69df311a78"
+      },
+      {
+        "name": "refactor/ascii-key-table",
+        "kind": "branch",
+        "source": "fork:refactor/ascii-key-table",
+        "pin": "ee766d1869860a7c318c5fb781b8f77a1215a69b"
+      },
+      {
+        "name": "refactor/consumer-hid-aliases",
+        "kind": "branch",
+        "source": "fork:refactor/consumer-hid-aliases",
+        "pin": "c596998c896dbc7b6731be5f416bc623063761d0"
+      },
+      {
+        "name": "refactor/config-single-defaults",
+        "kind": "branch",
+        "source": "fork:refactor/config-single-defaults",
+        "pin": "8593ec738386221b17405bb4337f19574027ac22",
+        "fixup": "7fbc054f6fdeb4196fcc7e5b3850094c50e7186a"
+      },
+      {
+        "name": "refactor/config-u8-bounded",
+        "kind": "branch",
+        "source": "fork:refactor/config-u8-bounded",
+        "pin": "6795bef98f80db8be7c3717f4530a6a941185abc"
+      },
+      {
+        "name": "refactor/config-event-names",
+        "kind": "branch",
+        "source": "fork:refactor/config-event-names",
+        "pin": "83dd19bd26150fe03cb3a7e7a82bbf0137d436d9"
+      },
+      {
+        "name": "refactor/keymap-layer-helpers",
+        "kind": "branch",
+        "source": "fork:refactor/keymap-layer-helpers",
+        "pin": "9ec845793f37f28541b5959b361ee5dd6ccc82fc"
+      },
+      {
+        "name": "refactor/keyboard-dead-state",
+        "kind": "branch",
+        "source": "fork:refactor/keyboard-dead-state",
+        "pin": "ecad011ae2351bc44cbf99c1e39c1c0180827275",
+        "fixup": "3d92673a6f7d617ab40b674fa533e189dece4e7a"
+      },
+      {
+        "name": "refactor/usb-write-composite",
+        "kind": "branch",
+        "source": "fork:refactor/usb-write-composite",
+        "pin": "22c8d55073a1d147355a44354ed63b67acb63b21"
+      },
+      {
+        "name": "refactor/usb-dfu-alts",
+        "kind": "branch",
+        "source": "fork:refactor/usb-dfu-alts",
+        "pin": "3509cc1a27882f5dff8ba0701ee7080cc4501cf7"
+      },
+      {
+        "name": "refactor/split-gatt-uuids",
+        "kind": "branch",
+        "source": "fork:refactor/split-gatt-uuids",
+        "pin": "cc5f225547d1e66f3025de677d345263a55fcaf6"
+      },
+      {
+        "name": "refactor/split-serial-manager",
+        "kind": "branch",
+        "source": "fork:refactor/split-serial-manager",
+        "pin": "73a496591e02630348af0c3612acfe37148aa44f",
+        "fixup": "aa635c080a348f3caf9757db4a6a4c115dc8cab5"
       }
     ],
     "results": [
@@ -1043,6 +1145,129 @@
           "81278957290d0b574efaef2ab311651274638b69",
           "fe11d065d3c7b55b282725368628c356b32f40ab"
         ]
+      },
+      {
+        "name": "pr-1513",
+        "oid": "df5cc91a60436ff7a00218849243172435020706",
+        "status": "merged",
+        "conflicted": true,
+        "resolutions": [
+          "41ff9e3530868978cb4478b9f3859892511b0b86"
+        ],
+        "fixup": "8b27012e7d31edfec9f78b9139ff9fec101b05bb"
+      },
+      {
+        "name": "pr-1514",
+        "oid": "fc8a18496cdad53c26a3c768975f91efd240a9e4",
+        "status": "merged",
+        "conflicted": true,
+        "resolutions": [
+          "4036ce0d66caa37588dabdd5493ca35f1ecebc7e",
+          "6cccd2e17ce7d1ff42a0ee541cc121d7b02c4ed6"
+        ]
+      },
+      {
+        "name": "refactor/bitfield-ops",
+        "oid": "d5cd4c4426292a3ed296ba0d2c72fa69df311a78",
+        "status": "merged",
+        "conflicted": false,
+        "resolutions": []
+      },
+      {
+        "name": "refactor/ascii-key-table",
+        "oid": "ee766d1869860a7c318c5fb781b8f77a1215a69b",
+        "status": "merged",
+        "conflicted": false,
+        "resolutions": []
+      },
+      {
+        "name": "refactor/consumer-hid-aliases",
+        "oid": "c596998c896dbc7b6731be5f416bc623063761d0",
+        "status": "merged",
+        "conflicted": true,
+        "resolutions": [
+          "aed57247edec97f7d4464885fc8fb6d4dad00af0",
+          "d71a328e74d1bcca8d689863e351a03ace1a7190"
+        ]
+      },
+      {
+        "name": "refactor/config-single-defaults",
+        "oid": "8593ec738386221b17405bb4337f19574027ac22",
+        "status": "merged",
+        "conflicted": true,
+        "resolutions": [
+          "f1ccc6d94c66cfdb5be8eb2f617ee32c6f22b6e9"
+        ],
+        "fixup": "7fbc054f6fdeb4196fcc7e5b3850094c50e7186a"
+      },
+      {
+        "name": "refactor/config-u8-bounded",
+        "oid": "6795bef98f80db8be7c3717f4530a6a941185abc",
+        "status": "merged",
+        "conflicted": true,
+        "resolutions": [
+          "ceec8c859a28387de073a048884c79b1cbd0a9ce"
+        ]
+      },
+      {
+        "name": "refactor/config-event-names",
+        "oid": "83dd19bd26150fe03cb3a7e7a82bbf0137d436d9",
+        "status": "merged",
+        "conflicted": true,
+        "resolutions": [
+          "dc8ffad536c9238bfeba1e3c3e75a6b3dbbc2ca7"
+        ]
+      },
+      {
+        "name": "refactor/keymap-layer-helpers",
+        "oid": "9ec845793f37f28541b5959b361ee5dd6ccc82fc",
+        "status": "merged",
+        "conflicted": false,
+        "resolutions": []
+      },
+      {
+        "name": "refactor/keyboard-dead-state",
+        "oid": "ecad011ae2351bc44cbf99c1e39c1c0180827275",
+        "status": "merged",
+        "conflicted": true,
+        "resolutions": [
+          "b531484909ab5cfb170b27febe71a8784b07098d"
+        ],
+        "fixup": "3d92673a6f7d617ab40b674fa533e189dece4e7a"
+      },
+      {
+        "name": "refactor/usb-write-composite",
+        "oid": "22c8d55073a1d147355a44354ed63b67acb63b21",
+        "status": "merged",
+        "conflicted": false,
+        "resolutions": []
+      },
+      {
+        "name": "refactor/usb-dfu-alts",
+        "oid": "3509cc1a27882f5dff8ba0701ee7080cc4501cf7",
+        "status": "merged",
+        "conflicted": false,
+        "resolutions": []
+      },
+      {
+        "name": "refactor/split-gatt-uuids",
+        "oid": "cc5f225547d1e66f3025de677d345263a55fcaf6",
+        "status": "merged",
+        "conflicted": true,
+        "resolutions": [
+          "0182f606ef2839db63b4f95f072dece7fdbc4529",
+          "0f9c999c9698809fed0e52df649767be7b93fa08"
+        ]
+      },
+      {
+        "name": "refactor/split-serial-manager",
+        "oid": "73a496591e02630348af0c3612acfe37148aa44f",
+        "status": "merged",
+        "conflicted": true,
+        "resolutions": [
+          "b85bd2bf288682ad2d0cc68198ca85e804e6bc52"
+        ],
+        "fixup": "aa635c080a348f3caf9757db4a6a4c115dc8cab5"
       }
     ]
   }

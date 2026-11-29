@@ -218,6 +218,52 @@ branch = "fork:fix/mouse-button-ownership"
 [[entry]]
 branch = "fork:fix/rynk-driver-partial-frame"
 
+[[entry]]
+pr = 1513
+fixup = "patches/pr-1513-coherence.patch"
+
+[[entry]]
+pr = 1514
+
+[[entry]]
+branch = "fork:refactor/bitfield-ops"
+
+[[entry]]
+branch = "fork:refactor/ascii-key-table"
+
+[[entry]]
+branch = "fork:refactor/consumer-hid-aliases"
+
+[[entry]]
+branch = "fork:refactor/config-single-defaults"
+fixup = "patches/config-single-defaults-coherence.patch"
+
+[[entry]]
+branch = "fork:refactor/config-u8-bounded"
+
+[[entry]]
+branch = "fork:refactor/config-event-names"
+
+[[entry]]
+branch = "fork:refactor/keymap-layer-helpers"
+
+[[entry]]
+branch = "fork:refactor/keyboard-dead-state"
+fixup = "patches/keyboard-dead-state-coherence.patch"
+
+[[entry]]
+branch = "fork:refactor/usb-write-composite"
+
+[[entry]]
+branch = "fork:refactor/usb-dfu-alts"
+
+[[entry]]
+branch = "fork:refactor/split-gatt-uuids"
+
+[[entry]]
+branch = "fork:refactor/split-serial-manager"
+fixup = "patches/split-serial-manager-coherence.patch"
+
 [[exclude]]
 pr = 999
 reason = "held modifier combinations landed upstream in f91b22a0"

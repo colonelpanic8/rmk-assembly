@@ -1,0 +1,26 @@
+diff --git a/rmk/src/split/central.rs b/rmk/src/split/central.rs
+index 5c3244419..7e694276e 100644
+--- a/rmk/src/split/central.rs
++++ b/rmk/src/split/central.rs
+@@ -14,7 +14,7 @@ pub async fn run_peripheral_manager<S: Read + Write>(
+     matrix_config: crate::split::PeripheralMatrixConfig,
+     #[cfg(feature = "dfu_split")] policy: crate::split::dfu::UpdatePolicy,
+ ) {
+-    let peripheral_manager = crate::split::driver::PeripheralManager::new(
++    let mut peripheral_manager = crate::split::driver::PeripheralManager::new(
+         crate::split::serial::SerialSplitDriver::new(receiver),
+         id,
+         matrix_config,
+diff --git a/rmk/src/split/serial/mod.rs b/rmk/src/split/serial/mod.rs
+index 30f58fd1c..4d15cdc74 100644
+--- a/rmk/src/split/serial/mod.rs
++++ b/rmk/src/split/serial/mod.rs
+@@ -3,7 +3,7 @@ use embedded_io_async::{Read, Write};
+ use heapless::Deque;
+ 
+ use super::driver::SplitDriverError;
+-use crate::split::driver::{SplitReader, SplitWriter};
++use crate::split::driver::{PeripheralManager, SplitReader, SplitWriter, set_peripheral_connected};
+ use crate::split::{SPLIT_MESSAGE_MAX_SIZE, SplitMessage};
+ 
+ /// Frame delimiter: COBS guarantees no zero bytes inside an encoded frame.

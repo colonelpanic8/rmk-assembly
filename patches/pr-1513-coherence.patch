@@ -1,0 +1,43 @@
+diff --git a/rmk/src/matrix/direct_pin.rs b/rmk/src/matrix/direct_pin.rs
+index d7644a730..80549876f 100644
+--- a/rmk/src/matrix/direct_pin.rs
++++ b/rmk/src/matrix/direct_pin.rs
+@@ -173,7 +173,9 @@ mod tests {
+     use core::convert::Infallible;
+     use std::rc::Rc;
+ 
+-    use embedded_hal::digital::ErrorType;
++    use embedded_hal::digital::{ErrorType, InputPin};
++    #[cfg(feature = "async_matrix")]
++    use embedded_hal_async::digital::Wait;
+ 
+     use super::*;
+     use crate::test_support::test_block_on;
+diff --git a/rmk/src/matrix/hc595_matrix.rs b/rmk/src/matrix/hc595_matrix.rs
+index 139627d9e..9e5c21085 100644
+--- a/rmk/src/matrix/hc595_matrix.rs
++++ b/rmk/src/matrix/hc595_matrix.rs
+@@ -31,12 +31,12 @@
+ //! .await;
+ //! ```
+ 
++#[cfg(feature = "async_matrix")]
++use embassy_futures::select::select_array;
+ use embassy_time::Timer;
+ use embedded_hal::digital::OutputPin;
+ use embedded_hal_async::spi::SpiDevice;
+ use rmk_macro::input_device;
+-#[cfg(feature = "async_matrix")]
+-use {embassy_futures::select::select_array, embedded_hal_async::digital::Wait};
+ 
+ use crate::debounce::{DebounceState, DebouncerTrait};
+ use crate::event::KeyboardEvent;
+@@ -215,6 +215,8 @@ mod tests {
+ 
+     use embassy_futures::select::{Either, select};
+     use embassy_time::{Duration, Timer};
++    use embedded_hal::digital::InputPin;
++    use embedded_hal_async::digital::Wait;
+     use embedded_hal_async::spi::Operation;
+ 
+     use super::*;

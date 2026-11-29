@@ -1106,6 +1106,24 @@ paths = ["rmk-types/src/protocol/rynk/snapshots/wire_values.snap"]
 recorded = "2026-11-25T08:46:27.494812524+00:00"
 
 [[resolution]]
+entry = "pr-1513"
+hash = "41ff9e3530868978cb4478b9f3859892511b0b86"
+paths = ["rmk/src/matrix/hc595_matrix.rs"]
+recorded = "2026-11-29T02:10:51.514637816+00:00"
+
+[[resolution]]
+entry = "pr-1514"
+hash = "4036ce0d66caa37588dabdd5493ca35f1ecebc7e"
+paths = ["rmk/src/keymap.rs"]
+recorded = "2026-11-29T01:42:04.012665518+00:00"
+
+[[resolution]]
+entry = "pr-1514"
+hash = "6cccd2e17ce7d1ff42a0ee541cc121d7b02c4ed6"
+paths = ["rmk/src/keyboard/morse.rs"]
+recorded = "2026-11-29T01:42:04.012668094+00:00"
+
+[[resolution]]
 entry = "pr-984"
 hash = "15bb02f6f66eb04e21b98c8733cae2386ae3477c"
 paths = ["rmk/src/split/driver.rs"]
@@ -1134,3 +1152,57 @@ entry = "pr-984"
 hash = "eaf3db911b63995aef06bf9b614cac58b63c67ab"
 paths = ["rmk/src/split/peripheral.rs"]
 recorded = "2026-11-16T10:50:42.137447772+00:00"
+
+[[resolution]]
+entry = "refactor/config-event-names"
+hash = "dc8ffad536c9238bfeba1e3c3e75a6b3dbbc2ca7"
+paths = ["rmk-config/src/resolved/build_constants.rs"]
+recorded = "2026-11-29T01:45:15.376484692+00:00"
+
+[[resolution]]
+entry = "refactor/config-single-defaults"
+hash = "f1ccc6d94c66cfdb5be8eb2f617ee32c6f22b6e9"
+paths = ["rmk-config/src/lib.rs"]
+recorded = "2026-11-29T01:43:53.970362274+00:00"
+
+[[resolution]]
+entry = "refactor/config-u8-bounded"
+hash = "ceec8c859a28387de073a048884c79b1cbd0a9ce"
+paths = ["rmk-config/src/lib.rs"]
+recorded = "2026-11-29T01:44:24.424311923+00:00"
+
+[[resolution]]
+entry = "refactor/consumer-hid-aliases"
+hash = "aed57247edec97f7d4464885fc8fb6d4dad00af0"
+paths = ["rmk-types/src/keycode/consumer.rs"]
+recorded = "2026-11-29T01:43:09.419836865+00:00"
+
+[[resolution]]
+entry = "refactor/consumer-hid-aliases"
+hash = "d71a328e74d1bcca8d689863e351a03ace1a7190"
+paths = ["rmk-types/src/keycode/hid.rs"]
+recorded = "2026-11-29T01:43:09.419839039+00:00"
+
+[[resolution]]
+entry = "refactor/keyboard-dead-state"
+hash = "b531484909ab5cfb170b27febe71a8784b07098d"
+paths = ["rmk/src/keyboard.rs"]
+recorded = "2026-11-29T01:46:14.928972065+00:00"
+
+[[resolution]]
+entry = "refactor/split-gatt-uuids"
+hash = "0182f606ef2839db63b4f95f072dece7fdbc4529"
+paths = ["rmk/src/split/ble/central.rs"]
+recorded = "2026-11-29T01:47:30.397464573+00:00"
+
+[[resolution]]
+entry = "refactor/split-gatt-uuids"
+hash = "0f9c999c9698809fed0e52df649767be7b93fa08"
+paths = ["rmk/src/split/ble/mod.rs"]
+recorded = "2026-11-29T01:47:30.397467041+00:00"
+
+[[resolution]]
+entry = "refactor/split-serial-manager"
+hash = "b85bd2bf288682ad2d0cc68198ca85e804e6bc52"
+paths = ["rmk/src/split/serial/mod.rs"]
+recorded = "2026-11-29T01:48:27.278640254+00:00"
