@@ -1,7 +1,7 @@
 {
   "version": 1,
   "pins": {
-    "base": "faf25c5035e6bdb1619a0fde3001b3243ce9a495",
+    "base": "df64e3dcb37e841ea492b0ff51cbb2e77f8519cd",
     "entries": {
       "feat/auto-switch-transport": "9a86ff854b8f3cdae8ef4d0a5b88d3a139e48b1a",
       "feat/ble-advertising-backoff": "4e5758b362d9c479d69f506cb92cffa4ee4cd79d",
@@ -56,7 +56,7 @@
       "pr-1031": "9892ab0c629bdb5bf6bfa17f98f844d8b01533b8",
       "pr-1487": "f69aa2b928ed31b838f76fff405cd80f7ff58aa5",
       "pr-1488": "23e3e32e7ce0914d5475954cc56f730946419b96",
-      "pr-1513": "df5cc91a60436ff7a00218849243172435020706",
+      "pr-1513": "05f06abd8c858aac9d96690ff67379077dfef8ea",
       "pr-1514": "fc8a18496cdad53c26a3c768975f91efd240a9e4",
       "pr-984": "19000cd6d59a8a60d80058dd9d853c091d682c3f",
       "refactor/ascii-key-table": "ee766d1869860a7c318c5fb781b8f77a1215a69b",
@@ -76,13 +76,13 @@
   },
   "build": {
     "protocol": 1,
-    "generated": "2026-11-29T02:10:53.077245853+00:00",
-    "base": "faf25c5035e6bdb1619a0fde3001b3243ce9a495",
-    "commit": "1259ce39f7949d2858631577b46a5dc4f79b9c53",
-    "pre_provenance_commit": "1259ce39f7949d2858631577b46a5dc4f79b9c53",
-    "tree": "9f0a04cdef9326d7622210854b8e2261a73ab2ce",
-    "built_tree": "9f0a04cdef9326d7622210854b8e2261a73ab2ce",
-    "previous_tree": "e1f041cea74f16e39874fb100cc432080cd38df3",
+    "generated": "2026-11-30T05:02:03.245458189+00:00",
+    "base": "df64e3dcb37e841ea492b0ff51cbb2e77f8519cd",
+    "commit": "39eeadcd4be1d51f337381d208f43c5feb110d34",
+    "pre_provenance_commit": "39eeadcd4be1d51f337381d208f43c5feb110d34",
+    "tree": "da072d147d4bf50fee9d5f94149abef1fc8f0b68",
+    "built_tree": "da072d147d4bf50fee9d5f94149abef1fc8f0b68",
+    "previous_tree": "9f0a04cdef9326d7622210854b8e2261a73ab2ce",
     "tree_changed": true,
     "conflicts": 38,
     "manifest_entries": [
@@ -438,7 +438,7 @@
         "name": "pr-1513",
         "kind": "pr",
         "source": "upstream#1513",
-        "pin": "df5cc91a60436ff7a00218849243172435020706",
+        "pin": "05f06abd8c858aac9d96690ff67379077dfef8ea",
         "fixup": "8b27012e7d31edfec9f78b9139ff9fec101b05bb"
       },
       {
@@ -1148,7 +1148,7 @@
       },
       {
         "name": "pr-1513",
-        "oid": "df5cc91a60436ff7a00218849243172435020706",
+        "oid": "05f06abd8c858aac9d96690ff67379077dfef8ea",
         "status": "merged",
         "conflicted": true,
         "resolutions": [
