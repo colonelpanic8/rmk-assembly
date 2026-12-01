@@ -13,6 +13,7 @@
       "feat/device-data": "b5a3bb47e57fc7c790dea2d1a0bb43c5e7352575",
       "feat/hid-hires-scroll": "f4245761985cc4936f1475fac08cc03819ec371e",
       "feat/keymap-row-storage": "bb9fc32b245d30e9aa8f902f25b8ed7305e9458c",
+      "feat/lighting-extension-program": "862daa8ab628927ff4a7af7ed7227751f7879140",
       "feat/lighting-layer-indicator-conditions": "fdd03c64ee3f6ed9c03b6302165ff96156ebef15",
       "feat/lighting-rules": "e9bb0f61d5f6955cc6a317aad1cd1aadc39909d6",
       "feat/lighting-table-capacity": "2c1260f3ddd01baba1e2c19d707733c426868194",
@@ -76,15 +77,15 @@
   },
   "build": {
     "protocol": 1,
-    "generated": "2026-11-30T05:02:03.245458189+00:00",
+    "generated": "2026-12-01T05:10:49.707315375+00:00",
     "base": "df64e3dcb37e841ea492b0ff51cbb2e77f8519cd",
-    "commit": "39eeadcd4be1d51f337381d208f43c5feb110d34",
-    "pre_provenance_commit": "39eeadcd4be1d51f337381d208f43c5feb110d34",
-    "tree": "da072d147d4bf50fee9d5f94149abef1fc8f0b68",
-    "built_tree": "da072d147d4bf50fee9d5f94149abef1fc8f0b68",
-    "previous_tree": "9f0a04cdef9326d7622210854b8e2261a73ab2ce",
+    "commit": "9d0d1e78cebc0bcc6ab655c10a82c9ad5c60b882",
+    "pre_provenance_commit": "9d0d1e78cebc0bcc6ab655c10a82c9ad5c60b882",
+    "tree": "d6d861751e4015946262155edb95af8dc706ace4",
+    "built_tree": "d6d861751e4015946262155edb95af8dc706ace4",
+    "previous_tree": "40d3b76c78629c90f88360be0c6f31c491e3ea25",
     "tree_changed": true,
-    "conflicts": 38,
+    "conflicts": 39,
     "manifest_entries": [
       {
         "name": "fold/macro-hooks",
@@ -521,6 +522,13 @@
         "source": "fork:refactor/split-serial-manager",
         "pin": "73a496591e02630348af0c3612acfe37148aa44f",
         "fixup": "aa635c080a348f3caf9757db4a6a4c115dc8cab5"
+      },
+      {
+        "name": "feat/lighting-extension-program",
+        "kind": "branch",
+        "source": "fork:feat/lighting-extension-program",
+        "pin": "862daa8ab628927ff4a7af7ed7227751f7879140",
+        "fixup": "c8dc9501977b9fb8fa8fd73e238ea975f36dfb85"
       }
     ],
     "results": [
@@ -1268,6 +1276,20 @@
           "b85bd2bf288682ad2d0cc68198ca85e804e6bc52"
         ],
         "fixup": "aa635c080a348f3caf9757db4a6a4c115dc8cab5"
+      },
+      {
+        "name": "feat/lighting-extension-program",
+        "oid": "862daa8ab628927ff4a7af7ed7227751f7879140",
+        "status": "merged",
+        "conflicted": true,
+        "resolutions": [
+          "3850f8db66689b63e795d23ebae03d7a86fdd5d4",
+          "8f65b38e7bbe367fac4f9e71b3e3179d7492befe",
+          "9ecb44b086bdc5e5f22dd993f748d5d720514be5",
+          "b833df6bee654588a988573c880c5aad04385d76",
+          "cad5d4857141bbfd59317582acd44e14956627ff"
+        ],
+        "fixup": "c8dc9501977b9fb8fa8fd73e238ea975f36dfb85"
       }
     ]
   }

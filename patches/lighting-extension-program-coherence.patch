@@ -1,0 +1,13 @@
+diff --git a/rmk/src/host/rynk/mod.rs b/rmk/src/host/rynk/mod.rs
+index 5392f478e..7eb2e33b3 100644
+--- a/rmk/src/host/rynk/mod.rs
++++ b/rmk/src/host/rynk/mod.rs
+@@ -344,6 +344,8 @@ impl<'a> RynkService<'a> {
+             | Cmd::GetLightingReplicaStatus
+             | Cmd::GetLightingRuleStatus
+             | Cmd::GetLightingRules
++            | Cmd::GetLightingProgramStatus
++            | Cmd::GetLightingProgramChunk
+             | Cmd::GetLightingRuntimeConditionalSceneStatus
+             | Cmd::GetLightingRuntimeConditionalScenes
+             | Cmd::GetLightingExtendedRuntimeConditionalSceneStatus

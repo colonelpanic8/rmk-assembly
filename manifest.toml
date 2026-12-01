@@ -264,6 +264,10 @@ branch = "fork:refactor/split-gatt-uuids"
 branch = "fork:refactor/split-serial-manager"
 fixup = "patches/split-serial-manager-coherence.patch"
 
+[[entry]]
+branch = "fork:feat/lighting-extension-program"
+fixup = "patches/lighting-extension-program-coherence.patch"
+
 [[exclude]]
 pr = 999
 reason = "held modifier combinations landed upstream in f91b22a0"

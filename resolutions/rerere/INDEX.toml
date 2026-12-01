@@ -212,6 +212,36 @@ paths = ["rmk/src/input_device/pointing.rs"]
 recorded = "2026-11-25T09:00:47.943056673+00:00"
 
 [[resolution]]
+entry = "feat/lighting-extension-program"
+hash = "3850f8db66689b63e795d23ebae03d7a86fdd5d4"
+paths = ["rmk/src/host/rynk/mod.rs"]
+recorded = "2026-12-01T05:08:23.546165132+00:00"
+
+[[resolution]]
+entry = "feat/lighting-extension-program"
+hash = "8f65b38e7bbe367fac4f9e71b3e3179d7492befe"
+paths = ["rynk/src/api.rs"]
+recorded = "2026-12-01T05:08:23.546167346+00:00"
+
+[[resolution]]
+entry = "feat/lighting-extension-program"
+hash = "9ecb44b086bdc5e5f22dd993f748d5d720514be5"
+paths = ["rynk/rynk-wasm/src/client.rs"]
+recorded = "2026-12-01T05:08:23.546167807+00:00"
+
+[[resolution]]
+entry = "feat/lighting-extension-program"
+hash = "b833df6bee654588a988573c880c5aad04385d76"
+paths = ["docs/docs/main/docs/development/rynk_protocol.md"]
+recorded = "2026-12-01T05:08:23.546168037+00:00"
+
+[[resolution]]
+entry = "feat/lighting-extension-program"
+hash = "cad5d4857141bbfd59317582acd44e14956627ff"
+paths = ["rmk-types/src/protocol/rynk/command.rs"]
+recorded = "2026-12-01T05:08:23.546168268+00:00"
+
+[[resolution]]
 entry = "feat/lighting-layer-indicator-conditions"
 hash = "7240a148c3c9654c54b87452f3800fbcfe4f5dfb"
 paths = ["rynk/rynk-wasm/src/client.rs"]
