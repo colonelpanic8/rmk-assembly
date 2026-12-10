@@ -1,0 +1,12 @@
+diff --git a/rmk/src/host/rynk/mod.rs b/rmk/src/host/rynk/mod.rs
+index 876fef042..4384435c5 100644
+--- a/rmk/src/host/rynk/mod.rs
++++ b/rmk/src/host/rynk/mod.rs
+@@ -330,6 +330,7 @@ impl<'a> RynkService<'a> {
+             | Cmd::GetLightingRoutes
+             | Cmd::GetLightingKeys
+             | Cmd::GetLightingSceneStatus
++            | Cmd::GetLightingSceneStyleStatus
+             | Cmd::GetLightingScenes
+             | Cmd::GetLightingOverlay
+             | Cmd::GetLightingCompiledSceneStatus

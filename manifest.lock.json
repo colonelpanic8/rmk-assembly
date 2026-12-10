@@ -16,6 +16,7 @@
       "feat/lighting-extension-program": "862daa8ab628927ff4a7af7ed7227751f7879140",
       "feat/lighting-layer-indicator-conditions": "fdd03c64ee3f6ed9c03b6302165ff96156ebef15",
       "feat/lighting-rules": "e9bb0f61d5f6955cc6a317aad1cd1aadc39909d6",
+      "feat/lighting-scene-style-status": "23b841344ef14761a12f79129b2ebababd4b05c0",
       "feat/lighting-table-capacity": "2c1260f3ddd01baba1e2c19d707733c426868194",
       "feat/maintenance-mode": "faf7c795b5ecbc43ea0432efa85dc649e9468950",
       "feat/morse-default-permissive-hold": "4990607165814b1fc6b7424b824eebc976eaff9a",
@@ -77,15 +78,15 @@
   },
   "build": {
     "protocol": 1,
-    "generated": "2026-12-01T05:10:49.707315375+00:00",
+    "generated": "2026-12-10T07:48:53.525211351+00:00",
     "base": "df64e3dcb37e841ea492b0ff51cbb2e77f8519cd",
-    "commit": "9d0d1e78cebc0bcc6ab655c10a82c9ad5c60b882",
-    "pre_provenance_commit": "9d0d1e78cebc0bcc6ab655c10a82c9ad5c60b882",
-    "tree": "d6d861751e4015946262155edb95af8dc706ace4",
-    "built_tree": "d6d861751e4015946262155edb95af8dc706ace4",
-    "previous_tree": "40d3b76c78629c90f88360be0c6f31c491e3ea25",
+    "commit": "95b1b2570b08fba61e23f0563baf9a52929042b0",
+    "pre_provenance_commit": "95b1b2570b08fba61e23f0563baf9a52929042b0",
+    "tree": "f3d36bdf81286940a6ee5b26c4750e9d35e31c75",
+    "built_tree": "f3d36bdf81286940a6ee5b26c4750e9d35e31c75",
+    "previous_tree": "71780204b7ebfbe4e8c96894ac1b79f0d066fdb1",
     "tree_changed": true,
-    "conflicts": 39,
+    "conflicts": 40,
     "manifest_entries": [
       {
         "name": "fold/macro-hooks",
@@ -529,6 +530,13 @@
         "source": "fork:feat/lighting-extension-program",
         "pin": "862daa8ab628927ff4a7af7ed7227751f7879140",
         "fixup": "c8dc9501977b9fb8fa8fd73e238ea975f36dfb85"
+      },
+      {
+        "name": "feat/lighting-scene-style-status",
+        "kind": "branch",
+        "source": "fork:feat/lighting-scene-style-status",
+        "pin": "23b841344ef14761a12f79129b2ebababd4b05c0",
+        "fixup": "9ba47f58d947a980bf3f2ea720b344af83db50c9"
       }
     ],
     "results": [
@@ -1290,6 +1298,20 @@
           "cad5d4857141bbfd59317582acd44e14956627ff"
         ],
         "fixup": "c8dc9501977b9fb8fa8fd73e238ea975f36dfb85"
+      },
+      {
+        "name": "feat/lighting-scene-style-status",
+        "oid": "23b841344ef14761a12f79129b2ebababd4b05c0",
+        "status": "merged",
+        "conflicted": true,
+        "resolutions": [
+          "512a0bc4328d8b81dcd451b1541d9104a996b36f",
+          "9180b91b307c99b72a8d9c78c36ade69e5bb9296",
+          "d834e918169ea2bb242e9db16897f21e301af10e",
+          "e6d48ccbbe2629b18bd32ea0128cec808d2b52cb",
+          "efb615ae0ef8822cd02677c7bbfe91e66ba7eaa2"
+        ],
+        "fixup": "9ba47f58d947a980bf3f2ea720b344af83db50c9"
       }
     ]
   }

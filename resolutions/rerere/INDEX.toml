@@ -308,6 +308,36 @@ paths = ["rynk/rynk-wasm/src/client.rs"]
 recorded = "2026-10-10T02:28:58.367218258+00:00"
 
 [[resolution]]
+entry = "feat/lighting-scene-style-status"
+hash = "512a0bc4328d8b81dcd451b1541d9104a996b36f"
+paths = ["rynk/rynk-wasm/src/client.rs"]
+recorded = "2026-12-10T07:48:31.993780955+00:00"
+
+[[resolution]]
+entry = "feat/lighting-scene-style-status"
+hash = "9180b91b307c99b72a8d9c78c36ade69e5bb9296"
+paths = ["docs/docs/main/docs/development/rynk_protocol.md"]
+recorded = "2026-12-10T07:48:31.993782658+00:00"
+
+[[resolution]]
+entry = "feat/lighting-scene-style-status"
+hash = "d834e918169ea2bb242e9db16897f21e301af10e"
+paths = ["rmk/src/lighting/standard/engine.rs"]
+recorded = "2026-12-10T07:48:31.993783049+00:00"
+
+[[resolution]]
+entry = "feat/lighting-scene-style-status"
+hash = "e6d48ccbbe2629b18bd32ea0128cec808d2b52cb"
+paths = ["rmk-types/src/protocol/rynk/command.rs"]
+recorded = "2026-12-10T07:48:31.993783249+00:00"
+
+[[resolution]]
+entry = "feat/lighting-scene-style-status"
+hash = "efb615ae0ef8822cd02677c7bbfe91e66ba7eaa2"
+paths = ["rynk/src/api.rs"]
+recorded = "2026-12-10T07:48:31.993783510+00:00"
+
+[[resolution]]
 entry = "feat/maintenance-mode"
 hash = "0b097dc409fd1abde1269edee6a0840e1339b7a4"
 paths = ["rmk-types/src/protocol/rynk/snapshots/wire_values.snap"]
