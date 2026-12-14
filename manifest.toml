@@ -269,13 +269,11 @@ branch = "fork:feat/lighting-extension-program"
 fixup = "patches/lighting-extension-program-coherence.patch"
 
 [[entry]]
-branch = "fork:perf/lighting-render-routing"
-
-[[entry]]
-branch = "fork:perf/cobs-deframer-cursor"
-
-[[entry]]
 branch = "fork:perf/keyboard-fork-combo-fast-path"
+note = "Backport of upstream PR #1565 for base df64e3dcb; switch to pr = 1565 when base passes c75cc5fd2"
+
+[[entry]]
+pr = 1564
 
 [[exclude]]
 pr = 999

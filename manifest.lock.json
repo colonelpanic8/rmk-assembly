@@ -16,7 +16,7 @@
       "feat/lighting-extension-program": "862daa8ab628927ff4a7af7ed7227751f7879140",
       "feat/lighting-layer-indicator-conditions": "fdd03c64ee3f6ed9c03b6302165ff96156ebef15",
       "feat/lighting-rules": "e9bb0f61d5f6955cc6a317aad1cd1aadc39909d6",
-      "feat/lighting-table-capacity": "2c1260f3ddd01baba1e2c19d707733c426868194",
+      "feat/lighting-table-capacity": "1eee10ec6ec5ab699b699371d1f11fb71159b172",
       "feat/maintenance-mode": "faf7c795b5ecbc43ea0432efa85dc649e9468950",
       "feat/morse-default-permissive-hold": "4990607165814b1fc6b7424b824eebc976eaff9a",
       "feat/morse-hold-trigger-on-release": "73a92cd43ba8c02e6dc707813832d8c84211465f",
@@ -54,14 +54,13 @@
       "fold/runtime-behavior-parity": "e4046bd39545908cb99177670a460832fbdf3032",
       "fold/split-reliability": "78dfc67b909466381cfac0ae2f517db9f96ab55a",
       "fold/unicode-input": "cb5fcb5d98fc57fa06edc90cbb889f5f82f1adcb",
-      "perf/cobs-deframer-cursor": "2ca7beb23745e7677f8d4667f9b6624d045bf94d",
       "perf/keyboard-fork-combo-fast-path": "f6c89402f2d19761af58c7381bceef7cfe32a393",
-      "perf/lighting-render-routing": "1eee10ec6ec5ab699b699371d1f11fb71159b172",
       "pr-1031": "9892ab0c629bdb5bf6bfa17f98f844d8b01533b8",
       "pr-1487": "f69aa2b928ed31b838f76fff405cd80f7ff58aa5",
       "pr-1488": "23e3e32e7ce0914d5475954cc56f730946419b96",
       "pr-1513": "05f06abd8c858aac9d96690ff67379077dfef8ea",
       "pr-1514": "fc8a18496cdad53c26a3c768975f91efd240a9e4",
+      "pr-1564": "2ca7beb23745e7677f8d4667f9b6624d045bf94d",
       "pr-984": "19000cd6d59a8a60d80058dd9d853c091d682c3f",
       "refactor/ascii-key-table": "ee766d1869860a7c318c5fb781b8f77a1215a69b",
       "refactor/bitfield-ops": "d5cd4c4426292a3ed296ba0d2c72fa69df311a78",
@@ -80,15 +79,15 @@
   },
   "build": {
     "protocol": 1,
-    "generated": "2026-12-14T09:18:29.251810375+00:00",
+    "generated": "2026-12-14T09:25:23.724361808+00:00",
     "base": "df64e3dcb37e841ea492b0ff51cbb2e77f8519cd",
-    "commit": "96a449621186dae37e9a8be7c337c3d30c4327be",
-    "pre_provenance_commit": "96a449621186dae37e9a8be7c337c3d30c4327be",
+    "commit": "188acd6b8e15acfda0a433721654cc9f8af2d3c5",
+    "pre_provenance_commit": "188acd6b8e15acfda0a433721654cc9f8af2d3c5",
     "tree": "712cac54b2797e8ed24d79d76d55065625fd129c",
     "built_tree": "712cac54b2797e8ed24d79d76d55065625fd129c",
-    "previous_tree": "d6d861751e4015946262155edb95af8dc706ace4",
-    "tree_changed": true,
-    "conflicts": 0,
+    "previous_tree": "712cac54b2797e8ed24d79d76d55065625fd129c",
+    "tree_changed": false,
+    "conflicts": 39,
     "manifest_entries": [
       {
         "name": "fold/macro-hooks",
@@ -361,7 +360,7 @@
         "name": "feat/lighting-table-capacity",
         "kind": "branch",
         "source": "fork:feat/lighting-table-capacity",
-        "pin": "2c1260f3ddd01baba1e2c19d707733c426868194"
+        "pin": "1eee10ec6ec5ab699b699371d1f11fb71159b172"
       },
       {
         "name": "feat/keymap-row-storage",
@@ -534,22 +533,16 @@
         "fixup": "c8dc9501977b9fb8fa8fd73e238ea975f36dfb85"
       },
       {
-        "name": "perf/lighting-render-routing",
-        "kind": "branch",
-        "source": "fork:perf/lighting-render-routing",
-        "pin": "1eee10ec6ec5ab699b699371d1f11fb71159b172"
-      },
-      {
-        "name": "perf/cobs-deframer-cursor",
-        "kind": "branch",
-        "source": "fork:perf/cobs-deframer-cursor",
-        "pin": "2ca7beb23745e7677f8d4667f9b6624d045bf94d"
-      },
-      {
         "name": "perf/keyboard-fork-combo-fast-path",
         "kind": "branch",
         "source": "fork:perf/keyboard-fork-combo-fast-path",
         "pin": "f6c89402f2d19761af58c7381bceef7cfe32a393"
+      },
+      {
+        "name": "pr-1564",
+        "kind": "pr",
+        "source": "upstream#1564",
+        "pin": "2ca7beb23745e7677f8d4667f9b6624d045bf94d"
       }
     ],
     "results": [
@@ -1066,7 +1059,7 @@
       },
       {
         "name": "feat/lighting-table-capacity",
-        "oid": "2c1260f3ddd01baba1e2c19d707733c426868194",
+        "oid": "1eee10ec6ec5ab699b699371d1f11fb71159b172",
         "status": "merged",
         "conflicted": false,
         "resolutions": []
@@ -1313,22 +1306,15 @@
         "fixup": "c8dc9501977b9fb8fa8fd73e238ea975f36dfb85"
       },
       {
-        "name": "perf/lighting-render-routing",
-        "oid": "1eee10ec6ec5ab699b699371d1f11fb71159b172",
-        "status": "merged",
-        "conflicted": false,
-        "resolutions": []
-      },
-      {
-        "name": "perf/cobs-deframer-cursor",
-        "oid": "2ca7beb23745e7677f8d4667f9b6624d045bf94d",
-        "status": "merged",
-        "conflicted": false,
-        "resolutions": []
-      },
-      {
         "name": "perf/keyboard-fork-combo-fast-path",
         "oid": "f6c89402f2d19761af58c7381bceef7cfe32a393",
+        "status": "merged",
+        "conflicted": false,
+        "resolutions": []
+      },
+      {
+        "name": "pr-1564",
+        "oid": "2ca7beb23745e7677f8d4667f9b6624d045bf94d",
         "status": "merged",
         "conflicted": false,
         "resolutions": []
