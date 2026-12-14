@@ -54,6 +54,9 @@
       "fold/runtime-behavior-parity": "e4046bd39545908cb99177670a460832fbdf3032",
       "fold/split-reliability": "78dfc67b909466381cfac0ae2f517db9f96ab55a",
       "fold/unicode-input": "cb5fcb5d98fc57fa06edc90cbb889f5f82f1adcb",
+      "perf/cobs-deframer-cursor": "2ca7beb23745e7677f8d4667f9b6624d045bf94d",
+      "perf/keyboard-fork-combo-fast-path": "f6c89402f2d19761af58c7381bceef7cfe32a393",
+      "perf/lighting-render-routing": "1eee10ec6ec5ab699b699371d1f11fb71159b172",
       "pr-1031": "9892ab0c629bdb5bf6bfa17f98f844d8b01533b8",
       "pr-1487": "f69aa2b928ed31b838f76fff405cd80f7ff58aa5",
       "pr-1488": "23e3e32e7ce0914d5475954cc56f730946419b96",
@@ -77,15 +80,15 @@
   },
   "build": {
     "protocol": 1,
-    "generated": "2026-12-01T05:10:49.707315375+00:00",
+    "generated": "2026-12-14T09:18:29.251810375+00:00",
     "base": "df64e3dcb37e841ea492b0ff51cbb2e77f8519cd",
-    "commit": "9d0d1e78cebc0bcc6ab655c10a82c9ad5c60b882",
-    "pre_provenance_commit": "9d0d1e78cebc0bcc6ab655c10a82c9ad5c60b882",
-    "tree": "d6d861751e4015946262155edb95af8dc706ace4",
-    "built_tree": "d6d861751e4015946262155edb95af8dc706ace4",
-    "previous_tree": "40d3b76c78629c90f88360be0c6f31c491e3ea25",
+    "commit": "96a449621186dae37e9a8be7c337c3d30c4327be",
+    "pre_provenance_commit": "96a449621186dae37e9a8be7c337c3d30c4327be",
+    "tree": "712cac54b2797e8ed24d79d76d55065625fd129c",
+    "built_tree": "712cac54b2797e8ed24d79d76d55065625fd129c",
+    "previous_tree": "d6d861751e4015946262155edb95af8dc706ace4",
     "tree_changed": true,
-    "conflicts": 39,
+    "conflicts": 0,
     "manifest_entries": [
       {
         "name": "fold/macro-hooks",
@@ -529,6 +532,24 @@
         "source": "fork:feat/lighting-extension-program",
         "pin": "862daa8ab628927ff4a7af7ed7227751f7879140",
         "fixup": "c8dc9501977b9fb8fa8fd73e238ea975f36dfb85"
+      },
+      {
+        "name": "perf/lighting-render-routing",
+        "kind": "branch",
+        "source": "fork:perf/lighting-render-routing",
+        "pin": "1eee10ec6ec5ab699b699371d1f11fb71159b172"
+      },
+      {
+        "name": "perf/cobs-deframer-cursor",
+        "kind": "branch",
+        "source": "fork:perf/cobs-deframer-cursor",
+        "pin": "2ca7beb23745e7677f8d4667f9b6624d045bf94d"
+      },
+      {
+        "name": "perf/keyboard-fork-combo-fast-path",
+        "kind": "branch",
+        "source": "fork:perf/keyboard-fork-combo-fast-path",
+        "pin": "f6c89402f2d19761af58c7381bceef7cfe32a393"
       }
     ],
     "results": [
@@ -1290,6 +1311,27 @@
           "cad5d4857141bbfd59317582acd44e14956627ff"
         ],
         "fixup": "c8dc9501977b9fb8fa8fd73e238ea975f36dfb85"
+      },
+      {
+        "name": "perf/lighting-render-routing",
+        "oid": "1eee10ec6ec5ab699b699371d1f11fb71159b172",
+        "status": "merged",
+        "conflicted": false,
+        "resolutions": []
+      },
+      {
+        "name": "perf/cobs-deframer-cursor",
+        "oid": "2ca7beb23745e7677f8d4667f9b6624d045bf94d",
+        "status": "merged",
+        "conflicted": false,
+        "resolutions": []
+      },
+      {
+        "name": "perf/keyboard-fork-combo-fast-path",
+        "oid": "f6c89402f2d19761af58c7381bceef7cfe32a393",
+        "status": "merged",
+        "conflicted": false,
+        "resolutions": []
       }
     ]
   }
