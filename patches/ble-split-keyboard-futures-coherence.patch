@@ -1,0 +1,350 @@
+diff --git a/rmk/src/keyboard.rs b/rmk/src/keyboard.rs
+index 5e1b87351..afe748c85 100644
+--- a/rmk/src/keyboard.rs
++++ b/rmk/src/keyboard.rs
+@@ -1425,7 +1425,7 @@ impl<'a> Keyboard<'a> {
+                     for idx in released_combos {
+                         if let Some(output) = self
+                             .keymap
+-                            .with_combos(|combos| combos[idx as usize].as_ref().map(|c| c.config.output))
++                            .with_combos(|combos| combos[idx as usize].as_ref().map(|c| c.output()))
+                         {
+                             self.process_key_action(&output, KeyboardEvent::combo(idx, false), event_time)
+                                 .await;
+diff --git a/rmk/src/keyboard/auto_mouse_layer.rs b/rmk/src/keyboard/auto_mouse_layer.rs
+index 8e21d58b2..6dd6afbdb 100644
+--- a/rmk/src/keyboard/auto_mouse_layer.rs
++++ b/rmk/src/keyboard/auto_mouse_layer.rs
+@@ -29,7 +29,7 @@ use crate::event::{
+     ActionEvent, AutoMouseLayerConfigChangeEvent, Axis, AxisValType, EventSubscriber, LayerChangeEvent, PointingEvent,
+     SubscribableEvent,
+ };
+-use crate::keymap::KeyMap;
++use crate::keymap::{AutoMouseLayerConfigRef, KeyMap};
+ use crate::processor::Processor;
+ 
+ /// [`Runnable`] for the auto mouse layer task.
+@@ -66,7 +66,7 @@ impl<'a, 'k> AutoMouseLayerRunner<'a, 'k> {
+     fn load_entries(keymap: &KeyMap<'_>) -> (Vec<EntryState, MAX_AUTO_MOUSE_LAYERS>, bool) {
+         let num_layer = keymap.num_layer();
+         let count = keymap.auto_mouse_layer_config_len();
+-        let mut entries: Vec<EntryState, MAX_AUTO_MOUSE_LAYERS> = Vec::new();
++        let mut entries = Vec::new();
+         let mut any_action_event_configured = false;
+         for config_idx in 0..count {
+             let Some((device_id, target_layer, uses_action_events)) = keymap
+@@ -118,11 +118,7 @@ impl<'a, 'k> AutoMouseLayerRunner<'a, 'k> {
+         };
+         let Some((threshold, timeout)) = self
+             .keymap
+-            .with_auto_mouse_layer_config(self.entries[idx].config_idx as usize, |c| {
+-                // threshold == 0 would short-circuit motion detection — guard against
+-                // a misconfigured Rust-API caller bypassing AutoMouseLayerConfig::new.
+-                (c.threshold.max(1), c.timeout)
+-            })
++            .with_auto_mouse_layer_config(self.entries[idx].config_idx as usize, |c| (c.threshold, c.timeout))
+         else {
+             return;
+         };
+@@ -177,8 +173,8 @@ impl<'a, 'k> AutoMouseLayerRunner<'a, 'k> {
+     async fn on_auto_mouse_layer_config_change_event(&mut self, _: AutoMouseLayerConfigChangeEvent) {
+         let mut released: Vec<u8, MAX_AUTO_MOUSE_LAYERS> = Vec::new();
+         for entry in &self.entries {
+-            if entry.self_activated && !released.contains(&entry.config.target_layer) {
+-                let _ = released.push(entry.config.target_layer);
++            if entry.self_activated && !released.contains(&entry.target_layer) {
++                let _ = released.push(entry.target_layer);
+             }
+         }
+         for layer in released {
+@@ -192,11 +188,13 @@ impl<'a, 'k> AutoMouseLayerRunner<'a, 'k> {
+     }
+ }
+ 
+-/// Per-entry runtime state. Configuration lives in [`KeyMap`] and is queried
+-/// by `config_idx` instead of cloned here.
++/// Per-entry runtime state. Static/runtime configuration lives in [`KeyMap`]
++/// and is queried by `config_idx` instead of cloned here.
+ #[derive(Clone)]
+ struct EntryState {
+     config_idx: u8,
++    /// Cached so config reloads can still deactivate the previously-held layer
++    /// after [`KeyMap`] has already switched to the new config list.
+     target_layer: u8,
+     /// `true` while this entry is holding the layer active. Multiple entries
+     /// may hold the same layer simultaneously when they share `target_layer`.
+@@ -269,11 +267,7 @@ fn earliest_deadline(entries: &[EntryState]) -> Option<Instant> {
+ /// Exact `device_id` match wins; otherwise the first entry with
+ /// `device_id == None` is used as a fallback. Returns `None` if the event
+ /// matches neither.
+-fn match_entry(
+-    entries: &[EntryState],
+-    device_id: u8,
+-    mut entry_device_id: impl FnMut(u8) -> Option<u8>,
+-) -> Option<usize> {
++fn match_entry(entries: &[EntryState], device_id: u8, mut entry_device_id: impl FnMut(u8) -> Option<u8>) -> Option<usize> {
+     let mut fallback = None;
+     for (i, e) in entries.iter().enumerate() {
+         match entry_device_id(e.config_idx) {
+@@ -351,7 +345,7 @@ fn keypress_step(
+     entries: &mut [EntryState],
+     action: Action,
+     now: Instant,
+-    with_config: impl Fn(u8, &mut dyn FnMut(&AutoMouseLayerConfig)),
++    with_config: impl Fn(u8, &mut dyn FnMut(AutoMouseLayerConfigRef<'_>)),
+ ) -> Vec<u8, MAX_AUTO_MOUSE_LAYERS> {
+     let mut released: Vec<u8, MAX_AUTO_MOUSE_LAYERS> = Vec::new();
+     for i in 0..entries.len() {
+@@ -472,9 +466,34 @@ mod tests {
+         }
+     }
+ 
++    #[derive(Clone)]
++    struct TestConfig {
++        device_id: Option<u8>,
++        target_layer: u8,
++        timeout: Duration,
++        threshold: u16,
++        deactivate_on_key: bool,
++        extra_mouse_keys: heapless::Vec<KeyCode, { rmk_types::auto_mouse::MAX_AUTO_MOUSE_LAYER_EXTRA_KEYS }>,
++        reset_timeout_on_key: bool,
++    }
++
++    impl TestConfig {
++        fn as_ref(&self) -> AutoMouseLayerConfigRef<'_> {
++            AutoMouseLayerConfigRef {
++                device_id: self.device_id,
++                target_layer: self.target_layer,
++                timeout: self.timeout,
++                threshold: self.threshold,
++                deactivate_on_key: self.deactivate_on_key,
++                extra_mouse_keys: self.extra_mouse_keys.as_slice(),
++                reset_timeout_on_key: self.reset_timeout_on_key,
++            }
++        }
++    }
++
+     #[derive(Clone)]
+     struct TestEntry {
+-        config: AutoMouseLayerConfig,
++        config: TestConfig,
+         self_activated: bool,
+         deadline: Option<Instant>,
+         overlap_warned: bool,
+@@ -535,7 +554,7 @@ mod tests {
+     fn keypress_step(entries: &mut [TestEntry], action: Action, now: Instant) -> Vec<u8, MAX_AUTO_MOUSE_LAYERS> {
+         let mut states = to_states(entries);
+         let released = super::keypress_step(&mut states, action, now, |idx, f| {
+-            f(&entries[idx as usize].config);
++            f(entries[idx as usize].config.as_ref());
+         });
+         sync_from_states(entries, &states);
+         released
+@@ -543,7 +562,7 @@ mod tests {
+ 
+     fn entry(device_id: Option<u8>) -> TestEntry {
+         TestEntry {
+-            config: AutoMouseLayerConfig {
++            config: TestConfig {
+                 device_id,
+                 target_layer: 0,
+                 timeout: embassy_time::Duration::from_millis(100),
+@@ -896,7 +915,7 @@ mod tests {
+ 
+     // ── deactivate_on_key ────────────────────────────────────────
+ 
+-    fn holding_entry_with_deactivate(target_layer: u8, exceptions: &'static [KeyCode]) -> TestEntry {
++    fn holding_entry_with_deactivate(target_layer: u8, exceptions: &[KeyCode]) -> TestEntry {
+         let mut e = entry_with_layer(Some(1), target_layer);
+         e.config.deactivate_on_key = true;
+         e.config.extra_mouse_keys.extend_from_slice(exceptions).unwrap();
+diff --git a/rmk/src/keymap.rs b/rmk/src/keymap.rs
+index 1bdf5d536..2a74f6ee2 100644
+--- a/rmk/src/keymap.rs
++++ b/rmk/src/keymap.rs
+@@ -27,6 +27,18 @@ use crate::keyboard::macros::Macros;
+ #[cfg(feature = "host_lock")]
+ use crate::matrix::MatrixState;
+ 
++/// Borrowed view of an active auto-mouse-layer entry without cloning its key exception list.
++#[derive(Clone, Copy)]
++pub(crate) struct AutoMouseLayerConfigRef<'a> {
++    pub(crate) device_id: Option<u8>,
++    pub(crate) target_layer: u8,
++    pub(crate) timeout: Duration,
++    pub(crate) threshold: u16,
++    pub(crate) deactivate_on_key: bool,
++    pub(crate) extra_mouse_keys: &'a [rmk_types::keycode::KeyCode],
++    pub(crate) reset_timeout_on_key: bool,
++}
++
+ /// All allocated data needed to build a [`KeyMap`].
+ pub struct KeymapData<
+     const ROW: usize,
+@@ -637,7 +649,11 @@ impl<'a> KeyMap<'a> {
+     }
+ 
+     pub(crate) fn auto_mouse_layer_config_len(&self) -> usize {
+-        self.inner.borrow().behavior.auto_mouse_layer.len()
++        let inner = self.inner.borrow();
++        match &inner.behavior.runtime_auto_mouse_layer {
++            Some(configs) => configs.len(),
++            None => inner.behavior.auto_mouse_layer.len(),
++        }
+     }
+ 
+     pub(crate) fn with_auto_mouse_layer_config<R>(
+@@ -647,13 +663,27 @@ impl<'a> KeyMap<'a> {
+     ) -> Option<R> {
+         let inner = self.inner.borrow();
+         if let Some(configs) = &inner.behavior.runtime_auto_mouse_layer {
+-            configs.get(idx).map(|c| f(AutoMouseLayerConfigRef::Runtime(c)))
++            let c = configs.get(idx)?;
++            Some(f(AutoMouseLayerConfigRef {
++                device_id: c.device_id,
++                target_layer: c.target_layer,
++                timeout: Duration::from_millis(c.timeout_ms as u64),
++                threshold: c.threshold.max(1),
++                deactivate_on_key: c.deactivate_on_key,
++                extra_mouse_keys: c.extra_mouse_keys.as_slice(),
++                reset_timeout_on_key: c.reset_timeout_on_key,
++            }))
+         } else {
+-            inner
+-                .behavior
+-                .auto_mouse_layer
+-                .get(idx)
+-                .map(|c| f(AutoMouseLayerConfigRef::Static(c)))
++            let c = inner.behavior.auto_mouse_layer.get(idx)?;
++            Some(f(AutoMouseLayerConfigRef {
++                device_id: c.device_id,
++                target_layer: c.target_layer,
++                timeout: c.timeout,
++                threshold: c.threshold.max(1),
++                deactivate_on_key: c.deactivate_on_key,
++                extra_mouse_keys: c.extra_mouse_keys,
++                reset_timeout_on_key: c.reset_timeout_on_key,
++            }))
+         }
+     }
+ 
+diff --git a/rmk/src/split/ble/central.rs b/rmk/src/split/ble/central.rs
+index 0d1b75886..2044d30d0 100644
+--- a/rmk/src/split/ble/central.rs
++++ b/rmk/src/split/ble/central.rs
+@@ -98,7 +98,12 @@ static LATENCY_POLICY: BlockingMutex<crate::RawMutex, Cell<LatencyPolicy>> =
+         battery: crate::SPLIT_CENTRAL_MAX_LATENCY_BATTERY,
+         override_latency: None,
+     }));
+-static LATENCY_CHANGED: PubSubChannel<crate::RawMutex, (), 1, 8, 1> = PubSubChannel::new();
++/// GATT client notification slots per peripheral connection: one for
++/// `message_to_central`, plus one for `custom_to_central` when enabled.
++const SPLIT_GATT_SLOTS: usize = if cfg!(feature = "custom_message") { 2 } else { 1 };
++
++static LATENCY_CHANGED: PubSubChannel<crate::RawMutex, (), 1, { crate::NUM_SPLIT_PERIPHERALS }, 1> =
++    PubSubChannel::new();
+ 
+ fn externally_powered() -> bool {
+     crate::state::current_usb_state() != rmk_types::connection::UsbState::Disabled
+@@ -129,10 +134,6 @@ pub(crate) fn power_source_changed() {
+     LATENCY_CHANGED.immediate_publisher().publish_immediate(());
+ }
+ 
+-/// GATT client notification slots per peripheral connection: one for
+-/// `message_to_central`, plus one for `custom_to_central` when enabled.
+-const SPLIT_GATT_SLOTS: usize = if cfg!(feature = "custom_message") { 2 } else { 1 };
+-
+ /// Scan for peripheral addresses, connect them, and hand each connection to
+ /// that slot's session; sessions report back on `ended`.
+ pub(crate) async fn scan_and_connect_peripherals<'a, C: Controller + CentralCmds>(
+@@ -672,6 +673,8 @@ async fn discover_and_run_manager<C: Controller + ControllerCmdAsync<LeSetPhy>,
+         client,
+     };
+     #[cfg(not(feature = "custom_message"))]
++    set_peripheral_connected(id, true);
++    #[cfg(not(feature = "custom_message"))]
+     PeripheralManager::new(split_ble_driver, id, matrix_config).run().await;
+     #[cfg(feature = "custom_message")]
+     {
+@@ -787,7 +790,7 @@ async fn update_conn_params_on_sleep_change<
+     let mut sleep_events = SleepStateEvent::subscriber();
+     let mut latency_changes = LATENCY_CHANGED
+         .subscriber()
+-        .expect("split latency policy supports eight peripheral managers");
++        .expect("split latency policy supports every peripheral manager");
+ 
+     let mut sleeping = crate::state::current_sleep_state();
+     if !sleeping {
+diff --git a/rmk/src/split/driver.rs b/rmk/src/split/driver.rs
+index b79c8df5d..66280d81d 100644
+--- a/rmk/src/split/driver.rs
++++ b/rmk/src/split/driver.rs
+@@ -507,13 +507,10 @@ impl<T: SplitReader + SplitWriter> PeripheralManager<T> {
+                 .send(&SplitMessage::SleepState(crate::state::current_sleep_state()))
+                 .await
+                 .is_err()
+-        {
+-            return;
+-        }
+-        if self
+-            .send(&SplitMessage::LayerState(super::current_layer_state()))
+-            .await
+-            .is_err()
++            || self
++                .send(&SplitMessage::LayerState(super::current_layer_state()))
++                .await
++                .is_err()
+         {
+             return;
+         }
+diff --git a/rmk/src/split/peripheral.rs b/rmk/src/split/peripheral.rs
+index 73857ecc7..08c765365 100644
+--- a/rmk/src/split/peripheral.rs
++++ b/rmk/src/split/peripheral.rs
+@@ -302,18 +302,22 @@ impl<S: SplitWriter + SplitReader> SplitPeripheral<S> {
+             }
+             #[cfg(feature = "dfu_split")]
+             SplitMessage::FirmwareChunk { offset, len, data } => {
+-                let actual_len = (len as usize).min(data.0.len());
+-                let chunk_data = &data.0[..actual_len];
+-                let mut buf: heapless::Vec<u8, { crate::dfu::BLOCK_SIZE_DFU }> = heapless::Vec::new();
+-                if buf.extend_from_slice(chunk_data).is_err() {
+-                    error!("dfu_split: chunk too large for DFU command buffer");
+-                    return;
+-                }
+-                // The peripheral never receives Start(Local); the first chunk opens the session.
+-                if offset == 0 {
+-                    publish_event(DfuCmdEvent(DfuCmd::Start(DfuTarget::Local)));
+-                }
+-                publish_event(DfuCmdEvent(DfuCmd::Write(DfuTarget::Local, offset, buf)));
++                let crc = {
++                    let actual_len = (len as usize).min(data.0.len());
++                    let chunk_data = &data.0[..actual_len];
++                    let crc = crate::crc32::crc32(chunk_data);
++                    let mut buf: heapless::Vec<u8, { crate::dfu::BLOCK_SIZE_DFU }> = heapless::Vec::new();
++                    if buf.extend_from_slice(chunk_data).is_err() {
++                        error!("dfu_split: chunk too large for DFU command buffer");
++                        return;
++                    }
++                    // The peripheral never receives Start(Local); the first chunk opens the session.
++                    if offset == 0 {
++                        publish_event(DfuCmdEvent(DfuCmd::Start(DfuTarget::Local)));
++                    }
++                    publish_event(DfuCmdEvent(DfuCmd::Write(DfuTarget::Local, offset, buf)));
++                    crc
++                };
+                 // Wait for handler to finish write_chunk before sending ack
+                 loop {
+                     match SPLIT_RESPONSE_CHANNEL.receiver().receive().await {
+@@ -322,10 +326,7 @@ impl<S: SplitWriter + SplitReader> SplitPeripheral<S> {
+                     }
+                 }
+                 // Transport-Ack
+-                let ack = SplitMessage::FirmwareChunkAck {
+-                    offset,
+-                    crc: crate::crc32::crc32(chunk_data),
+-                };
++                let ack = SplitMessage::FirmwareChunkAck { offset, crc };
+                 self.split_driver.write(&ack).await.ok();
+             }
+             #[cfg(feature = "dfu_split")]

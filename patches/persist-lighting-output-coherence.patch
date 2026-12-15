@@ -1,0 +1,36 @@
+diff --git a/rmk/src/lighting/standard/engine.rs b/rmk/src/lighting/standard/engine.rs
+index d387e08f3..e34336a56 100644
+--- a/rmk/src/lighting/standard/engine.rs
++++ b/rmk/src/lighting/standard/engine.rs
+@@ -224,6 +224,11 @@ impl<
+         self
+     }
+ 
++    /// In-place equivalent of [`Self::with_output_brightness`].
++    pub fn set_output_brightness(&mut self, level: u8) {
++        self.output_brightness = level;
++    }
++
+     pub const fn with_controls(mut self, controls: LightingControls) -> Self {
+         self.output_mode = controls.initial_output_mode;
+         self.effective_output_enabled = matches!(self.output_mode, OutputMode::AlwaysOn);
+diff --git a/rmk/src/lighting/standard/tests.rs b/rmk/src/lighting/standard/tests.rs
+index ce4fb185b..0c8bac209 100644
+--- a/rmk/src/lighting/standard/tests.rs
++++ b/rmk/src/lighting/standard/tests.rs
+@@ -3110,6 +3110,7 @@ fn engine_init_in_place_and_setters_match_builders() {
+         EmptySource,
+         EmptySource,
+     );
++    in_place.set_output_brightness(77);
+     in_place.set_controls(controls);
+     in_place.set_battery_status_provider(&NO_BATTERY_STATUS);
+ 
+@@ -3122,6 +3123,7 @@ fn engine_init_in_place_and_setters_match_builders() {
+         EmptySource,
+         EmptySource,
+     )
++    .with_output_brightness(77)
+     .with_controls(controls)
+     .with_battery_status_provider(&NO_BATTERY_STATUS);
+ 

@@ -213,6 +213,12 @@ recorded = "2026-11-25T09:00:47.943056673+00:00"
 
 [[resolution]]
 entry = "feat/lighting-extension-program"
+hash = "1ec63b1a9f05f40b4b3bceb934433852e5efaf03"
+paths = ["rmk/src/host/rynk/handlers/lighting.rs"]
+recorded = "2026-12-15T01:03:03.787082363+00:00"
+
+[[resolution]]
+entry = "feat/lighting-extension-program"
 hash = "3850f8db66689b63e795d23ebae03d7a86fdd5d4"
 paths = ["rmk/src/host/rynk/mod.rs"]
 recorded = "2026-12-01T05:08:23.546165132+00:00"
@@ -306,6 +312,12 @@ entry = "feat/lighting-rules"
 hash = "f914c47854eab041f2a46f6ea8ea897f0b3bfe51"
 paths = ["rynk/rynk-wasm/src/client.rs"]
 recorded = "2026-10-10T02:28:58.367218258+00:00"
+
+[[resolution]]
+entry = "feat/lighting-table-capacity"
+hash = "e175378374a2771a52bbd93238071d876dd37db7"
+paths = ["rmk/src/lighting/standard/engine.rs"]
+recorded = "2026-12-15T01:02:14.121559839+00:00"
 
 [[resolution]]
 entry = "feat/maintenance-mode"
@@ -867,33 +879,27 @@ recorded = "2026-10-22T19:01:43.161669201+00:00"
 
 [[resolution]]
 entry = "fold/pointing-runtime-config-pinned"
+hash = "02b66fe6910fc8668b32e19af5c46713b8d27874"
+paths = ["rmk/src/host/storage.rs"]
+recorded = "2026-12-15T01:01:30.823469526+00:00"
+
+[[resolution]]
+entry = "fold/pointing-runtime-config-pinned"
 hash = "91b49fc43fedc8728c6e3c347a8585b58e8bb211"
 paths = ["docs/docs/main/docs/development/rynk_protocol.md"]
 recorded = "2026-11-25T08:37:40.928478944+00:00"
 
 [[resolution]]
 entry = "fold/pointing-runtime-config-pinned"
-hash = "96ea039114147431c68af75d2b1dd47572a37cfd"
-paths = ["rmk/src/storage/mod.rs"]
-recorded = "2026-11-26T04:15:20.655602566+00:00"
-
-[[resolution]]
-entry = "fold/pointing-runtime-config-pinned"
-hash = "9d227011263c6a05c0196efcd90eb46b2436f86c"
-paths = ["rmk/src/input_device/pointing.rs"]
-recorded = "2026-11-25T08:37:40.928481018+00:00"
-
-[[resolution]]
-entry = "fold/pointing-runtime-config-pinned"
-hash = "a2551d54c01d6566227a7810f9a75d455d755d9b"
-paths = ["rmk/src/host/storage.rs"]
-recorded = "2026-10-10T02:05:20.006019271+00:00"
-
-[[resolution]]
-entry = "fold/pointing-runtime-config-pinned"
 hash = "a3a6b17d96a9cbf3867d64a622d5ae422ddeb12d"
 paths = ["rynk/rynk-wasm/src/client.rs"]
 recorded = "2026-10-10T02:05:20.006019619+00:00"
+
+[[resolution]]
+entry = "fold/pointing-runtime-config-pinned"
+hash = "a94560805fbfc2c34db9ff28c4cc02dbb6ac2e22"
+paths = ["rmk/src/storage/mod.rs"]
+recorded = "2026-12-15T01:01:30.823470910+00:00"
 
 [[resolution]]
 entry = "fold/pointing-runtime-config-pinned"
@@ -906,6 +912,12 @@ entry = "fold/pointing-runtime-config-pinned"
 hash = "b308b47927c846b001ea54bfc98c4244b6b6b08a"
 paths = ["rmk/src/keyboard.rs"]
 recorded = "2026-10-22T18:57:29.803803684+00:00"
+
+[[resolution]]
+entry = "fold/pointing-runtime-config-pinned"
+hash = "e00841d8322fa13f4bb1f7e6617cabe82688b33a"
+paths = ["rmk/src/input_device/pointing.rs"]
+recorded = "2026-12-15T01:01:30.823471278+00:00"
 
 [[resolution]]
 entry = "fold/pointing-runtime-config-pinned"
@@ -951,12 +963,6 @@ recorded = "2026-11-25T08:40:40.617130071+00:00"
 
 [[resolution]]
 entry = "fold/runtime-behavior-parity"
-hash = "4f5655008a29b832a4c8dc31635d1b85d34f2ffb"
-paths = ["rmk/src/host/storage.rs"]
-recorded = "2026-11-25T08:40:40.617130332+00:00"
-
-[[resolution]]
-entry = "fold/runtime-behavior-parity"
 hash = "6a2655102b0d6d5872d84d4e0cc07834966a0c5e"
 paths = ["rmk/src/storage/mod.rs"]
 recorded = "2026-11-25T21:30:16.209308291+00:00"
@@ -990,6 +996,12 @@ entry = "fold/runtime-behavior-parity"
 hash = "a5748d2e5572cc61e970ade3f23bb2d2977b5358"
 paths = ["rmk/src/keymap.rs"]
 recorded = "2026-10-10T02:07:53.848781729+00:00"
+
+[[resolution]]
+entry = "fold/runtime-behavior-parity"
+hash = "aa82a1401d37d7760c73409c1d2a7ea0fe0df1e5"
+paths = ["rmk/src/host/storage.rs"]
+recorded = "2026-12-15T01:01:44.739181112+00:00"
 
 [[resolution]]
 entry = "fold/runtime-behavior-parity"
@@ -1086,6 +1098,102 @@ entry = "fold/unicode-input"
 hash = "db21eb57e7e844882200e2168563e911bbdb532e"
 paths = ["rmk/src/keyboard.rs"]
 recorded = "2026-08-05T13:48:34.001728853+00:00"
+
+[[resolution]]
+entry = "perf/ble-split-keyboard-futures"
+hash = "0f4ce7a50e7046e2798bb29c3c577560a67a18ca"
+paths = ["rmk/src/ble/mod.rs"]
+recorded = "2026-12-15T01:04:41.006172243+00:00"
+
+[[resolution]]
+entry = "perf/ble-split-keyboard-futures"
+hash = "35745faea75654246bd5a92a22f78919495c6536"
+paths = ["rmk/src/keyboard/auto_mouse_layer.rs"]
+recorded = "2026-12-15T01:04:41.006173908+00:00"
+
+[[resolution]]
+entry = "perf/ble-split-keyboard-futures"
+hash = "3be6bcda54fe7c19ccf9d7934e0f57568eec9e53"
+paths = ["rmk/src/split/ble/central.rs"]
+recorded = "2026-12-15T01:04:41.006174168+00:00"
+
+[[resolution]]
+entry = "perf/ble-split-keyboard-futures"
+hash = "6400df5422e410c4b82c85015bba28d8e294b3be"
+paths = ["rmk/src/keyboard.rs"]
+recorded = "2026-12-15T01:04:41.006174307+00:00"
+
+[[resolution]]
+entry = "perf/ble-split-keyboard-futures"
+hash = "870552ac55dc523861ee370375414143aef7edbf"
+paths = ["rmk/src/keymap.rs"]
+recorded = "2026-12-15T01:04:41.006174487+00:00"
+
+[[resolution]]
+entry = "perf/ble-split-keyboard-futures"
+hash = "a2eca6e288264c015e0d299d05966cbfa0720037"
+paths = ["rmk/src/split/peripheral.rs"]
+recorded = "2026-12-15T01:04:41.006174639+00:00"
+
+[[resolution]]
+entry = "perf/macro-usb-boot-stack"
+hash = "a554405f2a9aefb9e6ada3785d0fa9cb5b1f43f3"
+paths = ["rmk/src/keymap.rs"]
+recorded = "2026-12-15T01:03:25.326925219+00:00"
+
+[[resolution]]
+entry = "perf/macro-usb-boot-stack"
+hash = "e0d564cf99b478917b5e21f60a02b476aec01db3"
+paths = ["rmk-macro/src/codegen/behavior.rs"]
+recorded = "2026-12-15T01:03:25.326926666+00:00"
+
+[[resolution]]
+entry = "perf/rynk-sync-dispatch"
+hash = "3974cb33a376662a7c4b43b4c7807f0cf083c006"
+paths = ["rmk/src/host/rynk/mod.rs"]
+recorded = "2026-12-15T01:06:10.241892316+00:00"
+
+[[resolution]]
+entry = "perf/rynk-sync-dispatch"
+hash = "72d9d58896503122af32c07dbcf56bf665e7c252"
+paths = ["rmk/src/host/rynk/handlers/connection.rs"]
+recorded = "2026-12-15T01:06:10.241894635+00:00"
+
+[[resolution]]
+entry = "perf/rynk-sync-dispatch"
+hash = "adc4c80172ace069e28e24e0fc1a618ec45aad01"
+paths = ["rmk/src/host/rynk/handlers/system.rs"]
+recorded = "2026-12-15T01:08:52.311663649+00:00"
+
+[[resolution]]
+entry = "perf/rynk-sync-dispatch"
+hash = "b19960ce27244dc71adced74b404a275d498264d"
+paths = ["rmk/src/host/rynk/handlers/status.rs"]
+recorded = "2026-12-15T01:06:10.241895358+00:00"
+
+[[resolution]]
+entry = "perf/rynk-sync-dispatch"
+hash = "b3431e7fbd44e06e868473e1afafa5f212b3ed05"
+paths = ["rmk/src/host/rynk/handlers/keymap.rs"]
+recorded = "2026-12-15T01:08:52.311665069+00:00"
+
+[[resolution]]
+entry = "perf/storage-ram-stack"
+hash = "3c180dac5eb398cf5ec9b5b7b94b81cc8e160730"
+paths = ["rmk/src/state.rs"]
+recorded = "2026-12-15T01:05:15.258050610+00:00"
+
+[[resolution]]
+entry = "perf/storage-ram-stack"
+hash = "49fe1a8f205f699623b27792203efa35c6452c5c"
+paths = ["rmk/src/storage/mod.rs"]
+recorded = "2026-12-15T01:05:53.453872661+00:00"
+
+[[resolution]]
+entry = "perf/storage-ram-stack"
+hash = "c7070561154c0aa4ab4bf31104ff441c62c5f85a"
+paths = ["rmk/src/split/peripheral.rs"]
+recorded = "2026-12-15T01:05:15.258052296+00:00"
 
 [[resolution]]
 entry = "pr-1487"
@@ -1233,6 +1341,6 @@ recorded = "2026-11-29T01:47:30.397467041+00:00"
 
 [[resolution]]
 entry = "refactor/split-serial-manager"
-hash = "b85bd2bf288682ad2d0cc68198ca85e804e6bc52"
+hash = "15955e182917b7c65a17b7ac20bb7fd5f311f56d"
 paths = ["rmk/src/split/serial/mod.rs"]
-recorded = "2026-11-29T01:48:27.278640254+00:00"
+recorded = "2026-12-15T01:02:30.651377505+00:00"

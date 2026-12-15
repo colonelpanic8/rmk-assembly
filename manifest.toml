@@ -175,6 +175,7 @@ summary = "Lighting keys persist the output mode and extension selection once pr
 
 [[entry]]
 branch = "fork:feat/lighting-table-capacity"
+fixup = "patches/lighting-table-capacity-coherence.patch"
 
 [[entry]]
 branch = "fork:feat/keymap-row-storage"
@@ -183,6 +184,7 @@ summary = "Keymap persists one flash item per 16-cell row segment instead of per
 [[entry]]
 branch = "fork:feat/persist-lighting-output"
 summary = "Output brightness, background and the effects' on-brightness persist across restarts (from moosylog/rynkbench docs/firmware/rmk-persist-lighting)"
+fixup = "patches/persist-lighting-output-coherence.patch"
 
 [[entry]]
 pr = 1487
@@ -274,6 +276,22 @@ note = "Backport of upstream PR #1565 for base df64e3dcb; switch to pr = 1565 wh
 
 [[entry]]
 pr = 1564
+
+[[entry]]
+branch = "fork:perf/macro-usb-boot-stack"
+fixup = "patches/macro-usb-boot-stack-coherence.patch"
+
+[[entry]]
+branch = "fork:perf/ble-split-keyboard-futures"
+fixup = "patches/ble-split-keyboard-futures-coherence.patch"
+
+[[entry]]
+branch = "fork:perf/storage-ram-stack"
+fixup = "patches/storage-ram-stack-coherence.patch"
+
+[[entry]]
+branch = "fork:perf/rynk-sync-dispatch"
+fixup = "patches/rynk-sync-dispatch-coherence.patch"
 
 [[exclude]]
 pr = 999

@@ -13,10 +13,10 @@
       "feat/device-data": "b5a3bb47e57fc7c790dea2d1a0bb43c5e7352575",
       "feat/hid-hires-scroll": "f4245761985cc4936f1475fac08cc03819ec371e",
       "feat/keymap-row-storage": "bb9fc32b245d30e9aa8f902f25b8ed7305e9458c",
-      "feat/lighting-extension-program": "862daa8ab628927ff4a7af7ed7227751f7879140",
+      "feat/lighting-extension-program": "93cada432c46b4aa1598a1a54e3de54f1ee4eb7e",
       "feat/lighting-layer-indicator-conditions": "fdd03c64ee3f6ed9c03b6302165ff96156ebef15",
       "feat/lighting-rules": "e9bb0f61d5f6955cc6a317aad1cd1aadc39909d6",
-      "feat/lighting-table-capacity": "1eee10ec6ec5ab699b699371d1f11fb71159b172",
+      "feat/lighting-table-capacity": "d27821440a77d22f4717d8c314c4c86c7da5ce29",
       "feat/maintenance-mode": "faf7c795b5ecbc43ea0432efa85dc649e9468950",
       "feat/morse-default-permissive-hold": "4990607165814b1fc6b7424b824eebc976eaff9a",
       "feat/morse-hold-trigger-on-release": "73a92cd43ba8c02e6dc707813832d8c84211465f",
@@ -25,7 +25,7 @@
       "feat/morse-retro-tap": "8dab9b5ee724701630c0259c034de108fe5136bc",
       "feat/morse-tap-unless-interrupted": "8e1c1f9703e5add320d73a27ecc96fb9975ca6e8",
       "feat/morse-unilateral-mod-chording": "87b74005308050a62e9de99a70a1fe59f8e389ef",
-      "feat/nrf-half-duplex-split": "62a9d65076a88017c40e13e5c40743e4322d4c71",
+      "feat/nrf-half-duplex-split": "3043d17d405ff97fa5b567f96518a2b532e94238",
       "feat/persist-key-lighting": "1cfe77886dfb448a815566dc42ab5f3578e6746e",
       "feat/persist-lighting-output": "78727b3868d9942f8db7937bf77e060a9600252b",
       "feat/persistent-layer-metadata": "7c451bcc5ccc0eb866d9767d7a2dad78d157ee1e",
@@ -43,18 +43,22 @@
       "fix/nrf-joystick-held-polling": "c1b29e236b1c38f027a1515cc19e30385fc2be92",
       "fix/pointing-mode-event-priority": "0ae6b56429d823200665b6ddb3bd9ea6edb4b90d",
       "fix/rynk-driver-partial-frame": "31ec6fb7d86fd5eef938e529f66da70a1447f0a7",
-      "fix/rynk-flash-backpressure": "8f22eaded91fefd38a7d39f936df3517567466de",
+      "fix/rynk-flash-backpressure": "261d10dd355fdc13859e4d04c90e5f6af8adbc84",
       "fix/storage-boot-read-error": "44bbc719db4ed7865131061913cb2fdfc5d581d6",
-      "fix/w25q-addressing-and-cs": "3314f29de92a779d6aca9a9a322443f192fbfec5",
+      "fix/w25q-addressing-and-cs": "825e4d3e505a363cfcc74b2e721d6ee4ea4ca347",
       "fold/cirque-pinnacle": "53b7a40131d42f83657d7c7de627559d68316843",
       "fold/connection-selection": "f0a989e66ffd16311be4e7023f3d2018abf5cb76",
       "fold/macro-hooks": "5c10b08da66e3486e22faefbeedad256e5207669",
       "fold/opposite-hand-hold": "aa87c053677587164265fc3a6fdb45f85920f8cb",
-      "fold/pointing-runtime-config-pinned": "92aa94551d881b25c4a9b03c7de66859ca61ca0a",
+      "fold/pointing-runtime-config-pinned": "37f193e2f396e96ccdf6e13effbf0a82f5257dfb",
       "fold/runtime-behavior-parity": "e4046bd39545908cb99177670a460832fbdf3032",
       "fold/split-reliability": "78dfc67b909466381cfac0ae2f517db9f96ab55a",
-      "fold/unicode-input": "cb5fcb5d98fc57fa06edc90cbb889f5f82f1adcb",
+      "fold/unicode-input": "3b255c34d1562807f549df9bb1a67df9778438ae",
+      "perf/ble-split-keyboard-futures": "2948808ae079d6a86f77e41665fb8112b105a553",
       "perf/keyboard-fork-combo-fast-path": "f6c89402f2d19761af58c7381bceef7cfe32a393",
+      "perf/macro-usb-boot-stack": "7fe62f512517e937b9ff93d2a3d833378a067fa2",
+      "perf/rynk-sync-dispatch": "e6ddd8acec81a9e3bffbe1f2ecfbecf3eb266965",
+      "perf/storage-ram-stack": "624318a476a79932940ede13e194d759900eb86f",
       "pr-1031": "9892ab0c629bdb5bf6bfa17f98f844d8b01533b8",
       "pr-1487": "f69aa2b928ed31b838f76fff405cd80f7ff58aa5",
       "pr-1488": "23e3e32e7ce0914d5475954cc56f730946419b96",
@@ -79,15 +83,15 @@
   },
   "build": {
     "protocol": 1,
-    "generated": "2026-12-14T09:25:23.724361808+00:00",
+    "generated": "2026-12-15T01:09:08.011662937+00:00",
     "base": "df64e3dcb37e841ea492b0ff51cbb2e77f8519cd",
-    "commit": "188acd6b8e15acfda0a433721654cc9f8af2d3c5",
-    "pre_provenance_commit": "188acd6b8e15acfda0a433721654cc9f8af2d3c5",
-    "tree": "712cac54b2797e8ed24d79d76d55065625fd129c",
-    "built_tree": "712cac54b2797e8ed24d79d76d55065625fd129c",
-    "previous_tree": "712cac54b2797e8ed24d79d76d55065625fd129c",
-    "tree_changed": false,
-    "conflicts": 39,
+    "commit": "bd9df755eb2aa73f174cf867ccd29417f654a2bc",
+    "pre_provenance_commit": "bd9df755eb2aa73f174cf867ccd29417f654a2bc",
+    "tree": "f0d69836a95746ccf4fcba44dfdd732f3e8c6958",
+    "built_tree": "f0d69836a95746ccf4fcba44dfdd732f3e8c6958",
+    "previous_tree": "34d9e677efa2a16d546261ff5cd5e54384393190",
+    "tree_changed": true,
+    "conflicts": 44,
     "manifest_entries": [
       {
         "name": "fold/macro-hooks",
@@ -179,7 +183,7 @@
         "name": "fold/unicode-input",
         "kind": "branch",
         "source": "fork:fold/unicode-input",
-        "pin": "cb5fcb5d98fc57fa06edc90cbb889f5f82f1adcb"
+        "pin": "3b255c34d1562807f549df9bb1a67df9778438ae"
       },
       {
         "name": "fold/cirque-pinnacle",
@@ -197,7 +201,7 @@
         "name": "fold/pointing-runtime-config-pinned",
         "kind": "branch",
         "source": "fork:fold/pointing-runtime-config-pinned",
-        "pin": "92aa94551d881b25c4a9b03c7de66859ca61ca0a"
+        "pin": "37f193e2f396e96ccdf6e13effbf0a82f5257dfb"
       },
       {
         "name": "fold/runtime-behavior-parity",
@@ -256,7 +260,7 @@
         "name": "feat/nrf-half-duplex-split",
         "kind": "branch",
         "source": "fork:feat/nrf-half-duplex-split",
-        "pin": "62a9d65076a88017c40e13e5c40743e4322d4c71",
+        "pin": "3043d17d405ff97fa5b567f96518a2b532e94238",
         "fixup": "957bc16c35335f97e7eb0d6bd61e0f78e2762f54"
       },
       {
@@ -316,7 +320,7 @@
         "name": "fix/rynk-flash-backpressure",
         "kind": "branch",
         "source": "fork:fix/rynk-flash-backpressure",
-        "pin": "8f22eaded91fefd38a7d39f936df3517567466de"
+        "pin": "261d10dd355fdc13859e4d04c90e5f6af8adbc84"
       },
       {
         "name": "feat/lighting-rules",
@@ -360,7 +364,8 @@
         "name": "feat/lighting-table-capacity",
         "kind": "branch",
         "source": "fork:feat/lighting-table-capacity",
-        "pin": "1eee10ec6ec5ab699b699371d1f11fb71159b172"
+        "pin": "d27821440a77d22f4717d8c314c4c86c7da5ce29",
+        "fixup": "3d2e23e9a0a0bdcffcc435a02d16397c50100b63"
       },
       {
         "name": "feat/keymap-row-storage",
@@ -372,7 +377,8 @@
         "name": "feat/persist-lighting-output",
         "kind": "branch",
         "source": "fork:feat/persist-lighting-output",
-        "pin": "78727b3868d9942f8db7937bf77e060a9600252b"
+        "pin": "78727b3868d9942f8db7937bf77e060a9600252b",
+        "fixup": "c8e3b813e215c4516d346ff00b6828ed368d47a7"
       },
       {
         "name": "pr-1487",
@@ -399,7 +405,7 @@
         "name": "fix/w25q-addressing-and-cs",
         "kind": "branch",
         "source": "fork:fix/w25q-addressing-and-cs",
-        "pin": "3314f29de92a779d6aca9a9a322443f192fbfec5"
+        "pin": "825e4d3e505a363cfcc74b2e721d6ee4ea4ca347"
       },
       {
         "name": "fix/encoder-named-layers",
@@ -529,7 +535,7 @@
         "name": "feat/lighting-extension-program",
         "kind": "branch",
         "source": "fork:feat/lighting-extension-program",
-        "pin": "862daa8ab628927ff4a7af7ed7227751f7879140",
+        "pin": "93cada432c46b4aa1598a1a54e3de54f1ee4eb7e",
         "fixup": "c8dc9501977b9fb8fa8fd73e238ea975f36dfb85"
       },
       {
@@ -543,6 +549,34 @@
         "kind": "pr",
         "source": "upstream#1564",
         "pin": "2ca7beb23745e7677f8d4667f9b6624d045bf94d"
+      },
+      {
+        "name": "perf/macro-usb-boot-stack",
+        "kind": "branch",
+        "source": "fork:perf/macro-usb-boot-stack",
+        "pin": "7fe62f512517e937b9ff93d2a3d833378a067fa2",
+        "fixup": "a33687745668fa6cdb66e6dda449e31e749610f6"
+      },
+      {
+        "name": "perf/ble-split-keyboard-futures",
+        "kind": "branch",
+        "source": "fork:perf/ble-split-keyboard-futures",
+        "pin": "2948808ae079d6a86f77e41665fb8112b105a553",
+        "fixup": "827d506818af9d6b382f040ec1c0205769bcdf85"
+      },
+      {
+        "name": "perf/storage-ram-stack",
+        "kind": "branch",
+        "source": "fork:perf/storage-ram-stack",
+        "pin": "624318a476a79932940ede13e194d759900eb86f",
+        "fixup": "ea847b9e7fb5015c04156c711a661a8742bc5d39"
+      },
+      {
+        "name": "perf/rynk-sync-dispatch",
+        "kind": "branch",
+        "source": "fork:perf/rynk-sync-dispatch",
+        "pin": "e6ddd8acec81a9e3bffbe1f2ecfbecf3eb266965",
+        "fixup": "5390f8264fcc90286d9f0551c194954ea1cdc8b1"
       }
     ],
     "results": [
@@ -684,7 +718,7 @@
       },
       {
         "name": "fold/unicode-input",
-        "oid": "cb5fcb5d98fc57fa06edc90cbb889f5f82f1adcb",
+        "oid": "3b255c34d1562807f549df9bb1a67df9778438ae",
         "status": "merged",
         "conflicted": true,
         "resolutions": [
@@ -715,17 +749,17 @@
       },
       {
         "name": "fold/pointing-runtime-config-pinned",
-        "oid": "92aa94551d881b25c4a9b03c7de66859ca61ca0a",
+        "oid": "37f193e2f396e96ccdf6e13effbf0a82f5257dfb",
         "status": "merged",
         "conflicted": true,
         "resolutions": [
+          "02b66fe6910fc8668b32e19af5c46713b8d27874",
           "91b49fc43fedc8728c6e3c347a8585b58e8bb211",
-          "96ea039114147431c68af75d2b1dd47572a37cfd",
-          "9d227011263c6a05c0196efcd90eb46b2436f86c",
-          "a2551d54c01d6566227a7810f9a75d455d755d9b",
           "a3a6b17d96a9cbf3867d64a622d5ae422ddeb12d",
+          "a94560805fbfc2c34db9ff28c4cc02dbb6ac2e22",
           "affcf414ff083807dfc8acc212c988546531a26f",
           "b308b47927c846b001ea54bfc98c4244b6b6b08a",
+          "e00841d8322fa13f4bb1f7e6617cabe82688b33a",
           "e693e79cedf556fdbdddbb1233feb6b52a1f84c3",
           "fb5bd1b415c278b3c62cede91ffea2ec101e6056"
         ]
@@ -741,13 +775,13 @@
           "2c155a77447155688184bde3d1b06ad63992abe0",
           "2c161dc120656b701fe88e1e13b16f29f08d9349",
           "4cb086942708c2c4cca086518cd18497933a2f2c",
-          "4f5655008a29b832a4c8dc31635d1b85d34f2ffb",
           "6a2655102b0d6d5872d84d4e0cc07834966a0c5e",
           "82299a07e7f892790bb8ddd973072c9b317822db",
           "8759cc905c857014162ce2a28d5658fc2aee4f3a",
           "9195cdff3c990b925cbc8c28474ea61bfcef965a",
           "98300ad22cc7af1fd6fec7e4a97214bb31919a61",
           "a5748d2e5572cc61e970ade3f23bb2d2977b5358",
+          "aa82a1401d37d7760c73409c1d2a7ea0fe0df1e5",
           "b450f5ceb402d73c22410de86b52d61bd7e10803",
           "b520fda10df57d21a58d7b3c225493e9930f1dc6",
           "b7fe84d98ca5f3721c5aec5cbf02f94fab9c7087",
@@ -863,7 +897,7 @@
       },
       {
         "name": "feat/nrf-half-duplex-split",
-        "oid": "62a9d65076a88017c40e13e5c40743e4322d4c71",
+        "oid": "3043d17d405ff97fa5b567f96518a2b532e94238",
         "status": "merged",
         "conflicted": true,
         "resolutions": [
@@ -977,7 +1011,7 @@
       },
       {
         "name": "fix/rynk-flash-backpressure",
-        "oid": "8f22eaded91fefd38a7d39f936df3517567466de",
+        "oid": "261d10dd355fdc13859e4d04c90e5f6af8adbc84",
         "status": "merged",
         "conflicted": true,
         "resolutions": [
@@ -1059,10 +1093,13 @@
       },
       {
         "name": "feat/lighting-table-capacity",
-        "oid": "1eee10ec6ec5ab699b699371d1f11fb71159b172",
+        "oid": "d27821440a77d22f4717d8c314c4c86c7da5ce29",
         "status": "merged",
-        "conflicted": false,
-        "resolutions": []
+        "conflicted": true,
+        "resolutions": [
+          "e175378374a2771a52bbd93238071d876dd37db7"
+        ],
+        "fixup": "3d2e23e9a0a0bdcffcc435a02d16397c50100b63"
       },
       {
         "name": "feat/keymap-row-storage",
@@ -1076,7 +1113,8 @@
         "oid": "78727b3868d9942f8db7937bf77e060a9600252b",
         "status": "merged",
         "conflicted": false,
-        "resolutions": []
+        "resolutions": [],
+        "fixup": "c8e3b813e215c4516d346ff00b6828ed368d47a7"
       },
       {
         "name": "pr-1487",
@@ -1116,7 +1154,7 @@
       },
       {
         "name": "fix/w25q-addressing-and-cs",
-        "oid": "3314f29de92a779d6aca9a9a322443f192fbfec5",
+        "oid": "825e4d3e505a363cfcc74b2e721d6ee4ea4ca347",
         "status": "merged",
         "conflicted": false,
         "resolutions": []
@@ -1287,16 +1325,17 @@
         "status": "merged",
         "conflicted": true,
         "resolutions": [
-          "b85bd2bf288682ad2d0cc68198ca85e804e6bc52"
+          "15955e182917b7c65a17b7ac20bb7fd5f311f56d"
         ],
         "fixup": "aa635c080a348f3caf9757db4a6a4c115dc8cab5"
       },
       {
         "name": "feat/lighting-extension-program",
-        "oid": "862daa8ab628927ff4a7af7ed7227751f7879140",
+        "oid": "93cada432c46b4aa1598a1a54e3de54f1ee4eb7e",
         "status": "merged",
         "conflicted": true,
         "resolutions": [
+          "1ec63b1a9f05f40b4b3bceb934433852e5efaf03",
           "3850f8db66689b63e795d23ebae03d7a86fdd5d4",
           "8f65b38e7bbe367fac4f9e71b3e3179d7492befe",
           "9ecb44b086bdc5e5f22dd993f748d5d720514be5",
@@ -1318,6 +1357,58 @@
         "status": "merged",
         "conflicted": false,
         "resolutions": []
+      },
+      {
+        "name": "perf/macro-usb-boot-stack",
+        "oid": "7fe62f512517e937b9ff93d2a3d833378a067fa2",
+        "status": "merged",
+        "conflicted": true,
+        "resolutions": [
+          "a554405f2a9aefb9e6ada3785d0fa9cb5b1f43f3",
+          "e0d564cf99b478917b5e21f60a02b476aec01db3"
+        ],
+        "fixup": "a33687745668fa6cdb66e6dda449e31e749610f6"
+      },
+      {
+        "name": "perf/ble-split-keyboard-futures",
+        "oid": "2948808ae079d6a86f77e41665fb8112b105a553",
+        "status": "merged",
+        "conflicted": true,
+        "resolutions": [
+          "0f4ce7a50e7046e2798bb29c3c577560a67a18ca",
+          "35745faea75654246bd5a92a22f78919495c6536",
+          "3be6bcda54fe7c19ccf9d7934e0f57568eec9e53",
+          "6400df5422e410c4b82c85015bba28d8e294b3be",
+          "870552ac55dc523861ee370375414143aef7edbf",
+          "a2eca6e288264c015e0d299d05966cbfa0720037"
+        ],
+        "fixup": "827d506818af9d6b382f040ec1c0205769bcdf85"
+      },
+      {
+        "name": "perf/storage-ram-stack",
+        "oid": "624318a476a79932940ede13e194d759900eb86f",
+        "status": "merged",
+        "conflicted": true,
+        "resolutions": [
+          "3c180dac5eb398cf5ec9b5b7b94b81cc8e160730",
+          "49fe1a8f205f699623b27792203efa35c6452c5c",
+          "c7070561154c0aa4ab4bf31104ff441c62c5f85a"
+        ],
+        "fixup": "ea847b9e7fb5015c04156c711a661a8742bc5d39"
+      },
+      {
+        "name": "perf/rynk-sync-dispatch",
+        "oid": "e6ddd8acec81a9e3bffbe1f2ecfbecf3eb266965",
+        "status": "merged",
+        "conflicted": true,
+        "resolutions": [
+          "3974cb33a376662a7c4b43b4c7807f0cf083c006",
+          "72d9d58896503122af32c07dbcf56bf665e7c252",
+          "adc4c80172ace069e28e24e0fc1a618ec45aad01",
+          "b19960ce27244dc71adced74b404a275d498264d",
+          "b3431e7fbd44e06e868473e1afafa5f212b3ed05"
+        ],
+        "fixup": "5390f8264fcc90286d9f0551c194954ea1cdc8b1"
       }
     ]
   }
