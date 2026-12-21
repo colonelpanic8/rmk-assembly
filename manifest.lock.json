@@ -13,9 +13,9 @@
       "feat/device-data": "b5a3bb47e57fc7c790dea2d1a0bb43c5e7352575",
       "feat/hid-hires-scroll": "f4245761985cc4936f1475fac08cc03819ec371e",
       "feat/keymap-row-storage": "bb9fc32b245d30e9aa8f902f25b8ed7305e9458c",
-      "feat/lighting-extension-program": "93cada432c46b4aa1598a1a54e3de54f1ee4eb7e",
+      "feat/lighting-extension-program": "6f16da2b6dcdf1d7d55d2b0f79e560320d1e2d6b",
       "feat/lighting-layer-indicator-conditions": "fdd03c64ee3f6ed9c03b6302165ff96156ebef15",
-      "feat/lighting-rules": "e9bb0f61d5f6955cc6a317aad1cd1aadc39909d6",
+      "feat/lighting-rules": "3550fb1cc272a9a5d7a49058e4fa3b32aaa62ea1",
       "feat/lighting-table-capacity": "d27821440a77d22f4717d8c314c4c86c7da5ce29",
       "feat/maintenance-mode": "faf7c795b5ecbc43ea0432efa85dc649e9468950",
       "feat/morse-default-permissive-hold": "4990607165814b1fc6b7424b824eebc976eaff9a",
@@ -84,13 +84,13 @@
   },
   "build": {
     "protocol": 1,
-    "generated": "2026-12-21T16:21:29.706088356+00:00",
+    "generated": "2026-12-21T16:26:13.336830046+00:00",
     "base": "df64e3dcb37e841ea492b0ff51cbb2e77f8519cd",
-    "commit": "b5a54cd42d6010dfc1d0659991165f0139c15dde",
-    "pre_provenance_commit": "b5a54cd42d6010dfc1d0659991165f0139c15dde",
-    "tree": "a369f6e20fa22ec79d6ba2581391f2cea370bf5c",
-    "built_tree": "a369f6e20fa22ec79d6ba2581391f2cea370bf5c",
-    "previous_tree": "b080572104b84bc277eae690dd48ba8f23f67239",
+    "commit": "808ad783c339f416b656a553153012432f7c48ee",
+    "pre_provenance_commit": "808ad783c339f416b656a553153012432f7c48ee",
+    "tree": "2285fd90d93f6cad735e3d7fc3284eb20e8997f3",
+    "built_tree": "2285fd90d93f6cad735e3d7fc3284eb20e8997f3",
+    "previous_tree": "a369f6e20fa22ec79d6ba2581391f2cea370bf5c",
     "tree_changed": true,
     "conflicts": 45,
     "manifest_entries": [
@@ -327,7 +327,7 @@
         "name": "feat/lighting-rules",
         "kind": "branch",
         "source": "fork:feat/lighting-rules",
-        "pin": "e9bb0f61d5f6955cc6a317aad1cd1aadc39909d6",
+        "pin": "3550fb1cc272a9a5d7a49058e4fa3b32aaa62ea1",
         "fixup": "e0014734ae29f3f181d516b5553c94d1461685aa"
       },
       {
@@ -536,7 +536,7 @@
         "name": "feat/lighting-extension-program",
         "kind": "branch",
         "source": "fork:feat/lighting-extension-program",
-        "pin": "93cada432c46b4aa1598a1a54e3de54f1ee4eb7e",
+        "pin": "6f16da2b6dcdf1d7d55d2b0f79e560320d1e2d6b",
         "fixup": "c8dc9501977b9fb8fa8fd73e238ea975f36dfb85"
       },
       {
@@ -577,7 +577,7 @@
         "kind": "branch",
         "source": "fork:perf/rynk-sync-dispatch",
         "pin": "e6ddd8acec81a9e3bffbe1f2ecfbecf3eb266965",
-        "fixup": "5390f8264fcc90286d9f0551c194954ea1cdc8b1"
+        "fixup": "615a4a038fdcbbf65c05d2e8950b23c3159325f0"
       },
       {
         "name": "fold/pointing-mouse-accel",
@@ -1029,7 +1029,7 @@
       },
       {
         "name": "feat/lighting-rules",
-        "oid": "e9bb0f61d5f6955cc6a317aad1cd1aadc39909d6",
+        "oid": "3550fb1cc272a9a5d7a49058e4fa3b32aaa62ea1",
         "status": "merged",
         "conflicted": true,
         "resolutions": [
@@ -1339,7 +1339,7 @@
       },
       {
         "name": "feat/lighting-extension-program",
-        "oid": "93cada432c46b4aa1598a1a54e3de54f1ee4eb7e",
+        "oid": "6f16da2b6dcdf1d7d55d2b0f79e560320d1e2d6b",
         "status": "merged",
         "conflicted": true,
         "resolutions": [
@@ -1416,7 +1416,7 @@
           "b19960ce27244dc71adced74b404a275d498264d",
           "b3431e7fbd44e06e868473e1afafa5f212b3ed05"
         ],
-        "fixup": "5390f8264fcc90286d9f0551c194954ea1cdc8b1"
+        "fixup": "615a4a038fdcbbf65c05d2e8950b23c3159325f0"
       },
       {
         "name": "fold/pointing-mouse-accel",

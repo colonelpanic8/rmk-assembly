@@ -1,5 +1,5 @@
 diff --git a/rmk/src/host/context.rs b/rmk/src/host/context.rs
-index 3552de63f..1217d1393 100644
+index 3552de6..3377e5d 100644
 --- a/rmk/src/host/context.rs
 +++ b/rmk/src/host/context.rs
 @@ -2,8 +2,6 @@
@@ -28,16 +28,19 @@ index 3552de63f..1217d1393 100644
              store(StorageItem::MorseHoldTriggerPositions(hold_trigger_positions)).await?;
          }
          Ok(true)
-@@ -572,7 +569,7 @@ impl<'a> KeyboardContext<'a> {
+@@ -572,7 +569,10 @@ impl<'a> KeyboardContext<'a> {
  
      #[cfg(feature = "rynk")]
      pub fn auto_mouse_layer_configs(&self) -> AutoMouseLayerConfigs {
 -        self.keymap.auto_mouse_layer_configs().into_iter().collect()
-+        self.keymap.auto_mouse_layer_configs()
++        let configs = self.keymap.auto_mouse_layer_configs();
++        #[cfg(feature = "std")]
++        let configs = configs.into_iter().collect();
++        configs
      }
  
      /// Atomically replace the auto mouse layer table after validating every
-@@ -603,12 +600,17 @@ impl<'a> KeyboardContext<'a> {
+@@ -603,12 +603,19 @@ impl<'a> KeyboardContext<'a> {
              }
          }
  
@@ -45,6 +48,8 @@ index 3552de63f..1217d1393 100644
 -            configs.into_iter().collect();
 -        self.keymap.set_auto_mouse_layer_configs(firmware_configs.clone());
 -        publish_event(AutoMouseLayerConfigChangeEvent);
++        #[cfg(feature = "std")]
++        let configs: heapless::Vec<_, { crate::MAX_AUTO_MOUSE_LAYERS }> = configs.into_iter().collect();
          #[cfg(feature = "storage")]
 -        store(StorageItem::AutoMouseLayerConfigs(firmware_configs)).await?;
 +        {
