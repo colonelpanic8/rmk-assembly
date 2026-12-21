@@ -9,7 +9,7 @@ fork = "https://github.com/colonelpanic8/rmk"
 
 [publish]
 remote = "fork"
-branch = "assembled"
+branch = "assembled-go60-custom-effects"
 
 [base]
 remote = "upstream"
@@ -267,6 +267,11 @@ fixup = "patches/split-serial-manager-coherence.patch"
 [[entry]]
 branch = "fork:feat/lighting-extension-program"
 fixup = "patches/lighting-extension-program-coherence.patch"
+
+[[entry]]
+branch = "fork:fold/pointing-mouse-accel"
+summary = "RMK #1586 for the Go60 custom-effects build, retaining its existing split and storage implementation"
+fixup = "patches/pointing-mouse-accel-coherence.patch"
 
 [[exclude]]
 pr = 999
