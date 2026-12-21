@@ -293,6 +293,11 @@ fixup = "patches/storage-ram-stack-coherence.patch"
 branch = "fork:perf/rynk-sync-dispatch"
 fixup = "patches/rynk-sync-dispatch-coherence.patch"
 
+[[entry]]
+branch = "fork:fold/pointing-mouse-accel"
+summary = "Backport RMK #1586 to the pre-ramp mouse keys so pointing devices can follow MouseAccel"
+fixup = "patches/pointing-mouse-accel-coherence.patch"
+
 [[exclude]]
 pr = 999
 reason = "held modifier combinations landed upstream in f91b22a0"

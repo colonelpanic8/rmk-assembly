@@ -878,6 +878,24 @@ paths = ["rmk/src/keyboard/morse.rs"]
 recorded = "2026-10-22T19:01:43.161669201+00:00"
 
 [[resolution]]
+entry = "fold/pointing-mouse-accel"
+hash = "06e4f1403ded430e2719375563bd7a08b5cbeda7"
+paths = ["rmk/src/input_device/pointing.rs"]
+recorded = "2026-12-21T16:19:04.370775844+00:00"
+
+[[resolution]]
+entry = "fold/pointing-mouse-accel"
+hash = "3585029f8a1316752e458186410dc0534f43dd8a"
+paths = ["rmk/src/keyboard/mouse.rs"]
+recorded = "2026-12-21T16:19:04.370777467+00:00"
+
+[[resolution]]
+entry = "fold/pointing-mouse-accel"
+hash = "b67777e59d60fe724505a6a9df0b59b6a697ebfc"
+paths = ["rmk/src/keyboard.rs"]
+recorded = "2026-12-21T16:19:04.370777848+00:00"
+
+[[resolution]]
 entry = "fold/pointing-runtime-config-pinned"
 hash = "02b66fe6910fc8668b32e19af5c46713b8d27874"
 paths = ["rmk/src/host/storage.rs"]

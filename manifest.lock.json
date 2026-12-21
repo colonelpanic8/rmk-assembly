@@ -50,6 +50,7 @@
       "fold/connection-selection": "f0a989e66ffd16311be4e7023f3d2018abf5cb76",
       "fold/macro-hooks": "5c10b08da66e3486e22faefbeedad256e5207669",
       "fold/opposite-hand-hold": "aa87c053677587164265fc3a6fdb45f85920f8cb",
+      "fold/pointing-mouse-accel": "3e1a5a8f2c66addd7e51c3cf67184c4f98064929",
       "fold/pointing-runtime-config-pinned": "37f193e2f396e96ccdf6e13effbf0a82f5257dfb",
       "fold/runtime-behavior-parity": "e4046bd39545908cb99177670a460832fbdf3032",
       "fold/split-reliability": "78dfc67b909466381cfac0ae2f517db9f96ab55a",
@@ -83,15 +84,15 @@
   },
   "build": {
     "protocol": 1,
-    "generated": "2026-12-15T01:13:23.012983369+00:00",
+    "generated": "2026-12-21T16:21:29.706088356+00:00",
     "base": "df64e3dcb37e841ea492b0ff51cbb2e77f8519cd",
-    "commit": "1d7b55d0b022d6833ddf150336a9a18682744890",
-    "pre_provenance_commit": "1d7b55d0b022d6833ddf150336a9a18682744890",
-    "tree": "d40953cafc67533427508a1b27941482d05c92f2",
-    "built_tree": "d40953cafc67533427508a1b27941482d05c92f2",
-    "previous_tree": "f0d69836a95746ccf4fcba44dfdd732f3e8c6958",
+    "commit": "b5a54cd42d6010dfc1d0659991165f0139c15dde",
+    "pre_provenance_commit": "b5a54cd42d6010dfc1d0659991165f0139c15dde",
+    "tree": "a369f6e20fa22ec79d6ba2581391f2cea370bf5c",
+    "built_tree": "a369f6e20fa22ec79d6ba2581391f2cea370bf5c",
+    "previous_tree": "b080572104b84bc277eae690dd48ba8f23f67239",
     "tree_changed": true,
-    "conflicts": 44,
+    "conflicts": 45,
     "manifest_entries": [
       {
         "name": "fold/macro-hooks",
@@ -577,6 +578,13 @@
         "source": "fork:perf/rynk-sync-dispatch",
         "pin": "e6ddd8acec81a9e3bffbe1f2ecfbecf3eb266965",
         "fixup": "5390f8264fcc90286d9f0551c194954ea1cdc8b1"
+      },
+      {
+        "name": "fold/pointing-mouse-accel",
+        "kind": "branch",
+        "source": "fork:fold/pointing-mouse-accel",
+        "pin": "3e1a5a8f2c66addd7e51c3cf67184c4f98064929",
+        "fixup": "ca0ef04e76b7692a94410d156b0079b1e4f0ff73"
       }
     ],
     "results": [
@@ -1409,6 +1417,18 @@
           "b3431e7fbd44e06e868473e1afafa5f212b3ed05"
         ],
         "fixup": "5390f8264fcc90286d9f0551c194954ea1cdc8b1"
+      },
+      {
+        "name": "fold/pointing-mouse-accel",
+        "oid": "3e1a5a8f2c66addd7e51c3cf67184c4f98064929",
+        "status": "merged",
+        "conflicted": true,
+        "resolutions": [
+          "06e4f1403ded430e2719375563bd7a08b5cbeda7",
+          "3585029f8a1316752e458186410dc0534f43dd8a",
+          "b67777e59d60fe724505a6a9df0b59b6a697ebfc"
+        ],
+        "fixup": "ca0ef04e76b7692a94410d156b0079b1e4f0ff73"
       }
     ]
   }
