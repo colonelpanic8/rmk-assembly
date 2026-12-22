@@ -56,7 +56,7 @@
       "fold/split-reliability": "78dfc67b909466381cfac0ae2f517db9f96ab55a",
       "fold/unicode-input": "00b4bae18bf44416a35a948c3f7b983ea8915096",
       "perf/ble-split-keyboard-futures": "2948808ae079d6a86f77e41665fb8112b105a553",
-      "perf/keyboard-fork-combo-fast-path": "f6c89402f2d19761af58c7381bceef7cfe32a393",
+      "perf/keyboard-fork-combo-fast-path": "7499170c16f12f7ba924feaa035703b78023b2d1",
       "perf/macro-usb-boot-stack": "7fe62f512517e937b9ff93d2a3d833378a067fa2",
       "perf/rynk-sync-dispatch": "e6ddd8acec81a9e3bffbe1f2ecfbecf3eb266965",
       "perf/storage-ram-stack": "624318a476a79932940ede13e194d759900eb86f",
@@ -84,13 +84,13 @@
   },
   "build": {
     "protocol": 1,
-    "generated": "2026-12-22T03:59:51.774081414+00:00",
+    "generated": "2026-12-22T05:03:20.360843887+00:00",
     "base": "df64e3dcb37e841ea492b0ff51cbb2e77f8519cd",
-    "commit": "4f118067a7b2f0059dd0a2cdd01abf70640622b8",
-    "pre_provenance_commit": "4f118067a7b2f0059dd0a2cdd01abf70640622b8",
-    "tree": "30b7ebaa149797d29106c0543af2b24c8fe511df",
-    "built_tree": "30b7ebaa149797d29106c0543af2b24c8fe511df",
-    "previous_tree": "2285fd90d93f6cad735e3d7fc3284eb20e8997f3",
+    "commit": "458626c1bd0d11cc51a936bbddb25d6943b53c1a",
+    "pre_provenance_commit": "458626c1bd0d11cc51a936bbddb25d6943b53c1a",
+    "tree": "16bf06352f60055330aaa246b86b645932bf1263",
+    "built_tree": "16bf06352f60055330aaa246b86b645932bf1263",
+    "previous_tree": "30b7ebaa149797d29106c0543af2b24c8fe511df",
     "tree_changed": true,
     "conflicts": 45,
     "manifest_entries": [
@@ -543,7 +543,7 @@
         "name": "perf/keyboard-fork-combo-fast-path",
         "kind": "branch",
         "source": "fork:perf/keyboard-fork-combo-fast-path",
-        "pin": "f6c89402f2d19761af58c7381bceef7cfe32a393"
+        "pin": "7499170c16f12f7ba924feaa035703b78023b2d1"
       },
       {
         "name": "pr-1564",
@@ -1354,7 +1354,7 @@
       },
       {
         "name": "perf/keyboard-fork-combo-fast-path",
-        "oid": "f6c89402f2d19761af58c7381bceef7cfe32a393",
+        "oid": "7499170c16f12f7ba924feaa035703b78023b2d1",
         "status": "merged",
         "conflicted": false,
         "resolutions": []
