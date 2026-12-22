@@ -84,13 +84,13 @@
   },
   "build": {
     "protocol": 1,
-    "generated": "2026-12-22T05:03:20.360843887+00:00",
+    "generated": "2026-12-22T05:13:05.411862416+00:00",
     "base": "df64e3dcb37e841ea492b0ff51cbb2e77f8519cd",
-    "commit": "458626c1bd0d11cc51a936bbddb25d6943b53c1a",
-    "pre_provenance_commit": "458626c1bd0d11cc51a936bbddb25d6943b53c1a",
-    "tree": "16bf06352f60055330aaa246b86b645932bf1263",
-    "built_tree": "16bf06352f60055330aaa246b86b645932bf1263",
-    "previous_tree": "30b7ebaa149797d29106c0543af2b24c8fe511df",
+    "commit": "5d818bf65f18aea994827662702bde520f952ce2",
+    "pre_provenance_commit": "5d818bf65f18aea994827662702bde520f952ce2",
+    "tree": "7b85afa6fa41b131df3f4efdd5ab04839a03c61f",
+    "built_tree": "7b85afa6fa41b131df3f4efdd5ab04839a03c61f",
+    "previous_tree": "16bf06352f60055330aaa246b86b645932bf1263",
     "tree_changed": true,
     "conflicts": 45,
     "manifest_entries": [
@@ -543,7 +543,8 @@
         "name": "perf/keyboard-fork-combo-fast-path",
         "kind": "branch",
         "source": "fork:perf/keyboard-fork-combo-fast-path",
-        "pin": "7499170c16f12f7ba924feaa035703b78023b2d1"
+        "pin": "7499170c16f12f7ba924feaa035703b78023b2d1",
+        "fixup": "002818855405c132db6753ac3df5cb2eaaef1086"
       },
       {
         "name": "pr-1564",
@@ -1357,7 +1358,8 @@
         "oid": "7499170c16f12f7ba924feaa035703b78023b2d1",
         "status": "merged",
         "conflicted": false,
-        "resolutions": []
+        "resolutions": [],
+        "fixup": "002818855405c132db6753ac3df5cb2eaaef1086"
       },
       {
         "name": "pr-1564",

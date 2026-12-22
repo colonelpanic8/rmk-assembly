@@ -273,6 +273,7 @@ fixup = "patches/lighting-extension-program-coherence.patch"
 [[entry]]
 branch = "fork:perf/keyboard-fork-combo-fast-path"
 note = "Backport of upstream PR #1565 for base df64e3dcb; switch to pr = 1565 when base passes c75cc5fd2"
+fixup = "patches/keyboard-fork-combo-fast-path-coherence.patch"
 
 [[entry]]
 pr = 1564
